@@ -1,0 +1,2768 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<meta name="description" content="NOVA STELYA — преміальна студія натяжних стель №1 в Україні. Інноваційні технології, архітектурний дизайн, 15 років гарантії. Розрахунок вартості за 9 кроків з точністю 99.9%.">
+<meta name="keywords" content="натяжні стелі Дніпро, преміум стелі Україна, парящі стелі, зоряне небо, світлові лінії, NOVA STELYA">
+<meta property="og:title" content="NOVA STELYA — Архітектура стель нового покоління">
+<meta property="og:description" content="Створюємо стелі, які змінюють простір. Преміум рішення від лідера індустрії.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://novastelya.com">
+<link rel="canonical" href="https://novastelya.com">
+<title>NOVA STELYA — Архітектура стель нового покоління | Преміум натяжні стелі України</title>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/fontsource/css/inter@latest/index.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/fontsource/css/space-grotesk@latest/index.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/fontsource/css/jetbrains-mono@latest/index.css" rel="stylesheet">
+
+<script>
+(function initTheme() {
+  try {
+    const saved = localStorage.getItem('nova-theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const theme = saved || (prefersDark ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', theme);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+})();
+</script>
+
+<style>
+/* =========================================================
+   NOVA STELYA · DUAL THEME SYSTEM 2026
+   ========================================================= */
+:root, [data-theme="light"] {
+  --c-bg: #faf8f3;
+  --c-bg-2: #f2efe6;
+  --c-bg-3: #eae6da;
+  --c-surface: rgba(10,10,10,0.028);
+  --c-surface-2: rgba(10,10,10,0.05);
+  --c-surface-solid: #ffffff;
+  --c-border: rgba(10,10,10,0.09);
+  --c-border-strong: rgba(10,10,10,0.18);
+  --c-text: #0e0e10;
+  --c-text-dim: #5a5a58;
+  --c-text-mute: #8a8a86;
+  --c-gold: #a87d2e;
+  --c-gold-2: #c9a04a;
+  --c-gold-deep: #7a5818;
+  --c-accent: #a87d2e;
+  
+  --grad-gold: linear-gradient(135deg, #7a5818 0%, #a87d2e 25%, #d4a854 50%, #a87d2e 75%, #7a5818 100%);
+  --grad-gold-text: linear-gradient(135deg, #7a5818 0%, #c9a04a 50%, #7a5818 100%);
+  --grad-mesh: radial-gradient(at 20% 20%, rgba(168,125,46,0.08) 0%, transparent 50%),
+               radial-gradient(at 80% 80%, rgba(201,160,74,0.06) 0%, transparent 50%);
+  
+  --shadow-sm: 0 2px 8px rgba(30, 25, 10, 0.04);
+  --shadow-md: 0 8px 24px rgba(30, 25, 10, 0.06);
+  --shadow-lg: 0 24px 60px rgba(30, 25, 10, 0.08);
+  --shadow-glow: 0 10px 40px rgba(168,125,46,0.25);
+}
+
+[data-theme="dark"] {
+  --c-bg: #07070a;
+  --c-bg-2: #0d0d12;
+  --c-bg-3: #14141c;
+  --c-surface: rgba(255,255,255,0.03);
+  --c-surface-2: rgba(255,255,255,0.05);
+  --c-surface-solid: #12121a;
+  --c-border: rgba(255,255,255,0.08);
+  --c-border-strong: rgba(255,255,255,0.16);
+  --c-text: #f0ede6;
+  --c-text-dim: #9a9a95;
+  --c-text-mute: #5a5a55;
+  --c-gold: #d4b574;
+  --c-gold-2: #f4d9a0;
+  --c-gold-deep: #a8884a;
+  --c-accent: #d4b574;
+  
+  --grad-gold: linear-gradient(135deg, #a8884a 0%, #d4b574 25%, #f4d9a0 50%, #d4b574 75%, #a8884a 100%);
+  --grad-gold-text: linear-gradient(135deg, #c9a04a 0%, #f4d9a0 50%, #c9a04a 100%);
+  --grad-mesh: radial-gradient(at 20% 20%, rgba(212,181,116,0.08) 0%, transparent 50%),
+               radial-gradient(at 80% 80%, rgba(212,181,116,0.05) 0%, transparent 50%);
+  
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+  --shadow-md: 0 8px 24px rgba(0,0,0,0.4);
+  --shadow-lg: 0 40px 100px rgba(0,0,0,0.5);
+  --shadow-glow: 0 10px 40px rgba(212,181,116,0.3);
+}
+
+:root {
+  --f-display: 'Space Grotesk', system-ui, sans-serif;
+  --f-sans: 'Inter', system-ui, sans-serif;
+  --f-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --max-w: 1480px;
+  --pad: clamp(20px, 4vw, 48px);
+  --header-h: 76px;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background: rgba(168,125,46,0.3); border-radius: 4px; }
+
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; color-scheme: light dark; }
+
+body {
+  font-family: var(--f-sans);
+  background: var(--c-bg);
+  color: var(--c-text);
+  line-height: 1.5;
+  overflow-x: hidden;
+  cursor: none;
+  min-height: 100vh;
+  transition: background 0.5s var(--ease-out), color 0.5s var(--ease-out);
+}
+
+@media (max-width: 900px) { body { cursor: auto; } }
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10000;
+  opacity: 0.028;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+[data-theme="dark"] body::before { opacity: 0.035; }
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: none; border: none; background: none; color: inherit; }
+ul, ol { list-style: none; }
+input, select, textarea { font: inherit; color: inherit; }
+
+/* Custom cursor */
+.cursor-dot, .cursor-ring {
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 10001;
+  mix-blend-mode: difference; will-change: transform;
+}
+.cursor-dot {
+  width: 6px; height: 6px; background: #fff; border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.cursor-ring {
+  width: 36px; height: 36px;
+  border: 1.5px solid rgba(255,255,255,0.6); border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: transform 0.25s var(--ease-out), width 0.25s, height 0.25s, border-color 0.25s;
+}
+.cursor-ring.hover { width: 64px; height: 64px; border-color: var(--c-gold); background: rgba(212,181,116,0.05); }
+.cursor-ring.clicking { transform: translate(-50%, -50%) scale(0.7); }
+@media (max-width: 900px) { .cursor-dot, .cursor-ring { display: none; } }
+
+/* Preloader */
+.preloader {
+  position: fixed; inset: 0; background: var(--c-bg); z-index: 9999;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 48px;
+  transition: opacity 0.8s var(--ease-out), visibility 0.8s;
+}
+.preloader.hidden { opacity: 0; visibility: hidden; }
+.preloader-logo { display: flex; align-items: center; gap: 16px; font-family: var(--f-display); font-size: 24px; font-weight: 700; letter-spacing: 0.15em; }
+.preloader-mark {
+  width: 56px; height: 56px; background: var(--grad-gold); border-radius: 14px;
+  display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 24px;
+  animation: preloaderPulse 2s ease-in-out infinite;
+}
+@keyframes preloaderPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+.preloader-progress { width: min(400px, 80vw); display: flex; flex-direction: column; gap: 12px; }
+.preloader-bar { height: 2px; background: var(--c-border); border-radius: 2px; overflow: hidden; }
+.preloader-fill { height: 100%; background: var(--grad-gold); width: 0%; transition: width 0.3s var(--ease-out); position: relative; }
+.preloader-fill::after { content: ''; position: absolute; right: 0; top: -3px; width: 8px; height: 8px; background: var(--c-gold-2); border-radius: 50%; box-shadow: 0 0 20px var(--c-gold); }
+.preloader-status { display: flex; justify-content: space-between; font-family: var(--f-mono); font-size: 11px; color: var(--c-text-dim); text-transform: uppercase; letter-spacing: 0.1em; }
+
+/* Scroll progress */
+.scroll-progress { position: fixed; top: 0; left: 0; width: 100%; height: 2px; z-index: 100; }
+.scroll-progress-bar { height: 100%; background: var(--grad-gold); width: 0%; transition: width 0.1s linear; box-shadow: 0 0 10px var(--c-gold); }
+
+/* Section nav dots */
+.section-nav {
+  position: fixed; right: 28px; top: 50%; transform: translateY(-50%); z-index: 50;
+  display: flex; flex-direction: column; gap: 16px;
+}
+@media (max-width: 1100px) { .section-nav { display: none; } }
+.section-nav-item {
+  position: relative; width: 2px; height: 24px;
+  background: var(--c-border-strong); cursor: none; transition: all 0.3s var(--ease-out);
+}
+.section-nav-item.active { height: 48px; background: var(--grad-gold); box-shadow: 0 0 12px var(--c-gold); }
+.section-nav-item::before {
+  content: attr(data-label); position: absolute; right: 16px; top: 50%;
+  transform: translateY(-50%) translateX(8px);
+  font-family: var(--f-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--c-text-dim); white-space: nowrap; opacity: 0;
+  transition: all 0.3s var(--ease-out); pointer-events: none;
+}
+.section-nav-item:hover::before { opacity: 1; transform: translateY(-50%) translateX(0); }
+
+/* Header */
+.site-header {
+  position: fixed; top: 0; left: 0; right: 0; height: var(--header-h); z-index: 90;
+  transition: background 0.4s var(--ease-out), backdrop-filter 0.4s, border-color 0.4s;
+  border-bottom: 1px solid transparent;
+}
+.site-header.scrolled {
+  background: rgba(250,248,243,0.78);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom-color: var(--c-border);
+}
+[data-theme="dark"] .site-header.scrolled { background: rgba(7,7,10,0.75); }
+
+.header-inner {
+  max-width: var(--max-w); margin: 0 auto; padding: 0 var(--pad); height: 100%;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+
+.logo {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--f-display); font-weight: 700; font-size: 17px; letter-spacing: 0.12em;
+  transition: opacity 0.3s;
+}
+.logo:hover { opacity: 0.7; }
+.logo-mark {
+  width: 34px; height: 34px; background: var(--grad-gold); border-radius: 9px;
+  display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 16px;
+  position: relative; overflow: hidden; flex-shrink: 0;
+}
+.logo-mark::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, transparent 40%, rgba(255,255,255,0.4) 50%, transparent 60%);
+  animation: shimmer 3s ease-in-out infinite;
+}
+@keyframes shimmer { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+
+.nav-primary { display: flex; align-items: center; gap: 32px; }
+.nav-list { display: flex; gap: 8px; }
+.nav-link {
+  padding: 8px 14px; font-size: 13.5px; font-weight: 500; color: var(--c-text-dim);
+  position: relative; transition: color 0.3s;
+}
+.nav-link:hover, .nav-link.active { color: var(--c-text); }
+.nav-link::after {
+  content: ''; position: absolute; bottom: 4px; left: 14px; right: 14px; height: 1px;
+  background: var(--c-gold); transform: scaleX(0); transform-origin: left;
+  transition: transform 0.4s var(--ease-out);
+}
+.nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+
+.header-meta { display: flex; align-items: center; gap: 16px; }
+.phone-pill {
+  display: flex; align-items: center; gap: 8px; padding: 8px 14px;
+  background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 100px;
+  font-family: var(--f-mono); font-size: 12px; transition: all 0.3s var(--ease-out);
+}
+.phone-pill:hover { border-color: var(--c-gold); color: var(--c-gold); }
+.phone-dot {
+  width: 6px; height: 6px; background: #2ecc71; border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(46,204,113,0.6); }
+  50% { box-shadow: 0 0 0 8px rgba(46,204,113,0); }
+}
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 12px 22px; border-radius: 100px; font-size: 13.5px; font-weight: 600;
+  letter-spacing: 0.02em; transition: all 0.4s var(--ease-out); position: relative;
+  overflow: hidden; white-space: nowrap;
+}
+.btn-gold { background: var(--grad-gold); color: #fff; text-shadow: 0 1px 1px rgba(0,0,0,0.1); }
+.btn-gold::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.25), transparent);
+  opacity: 0; transition: opacity 0.4s;
+}
+.btn-gold:hover::before { opacity: 1; }
+.btn-gold:hover { transform: translateY(-2px); box-shadow: var(--shadow-glow); }
+.btn-ghost { background: transparent; color: var(--c-text); border: 1px solid var(--c-border-strong); }
+.btn-ghost:hover { border-color: var(--c-gold); color: var(--c-gold); }
+.btn-xl { padding: 18px 36px; font-size: 15px; }
+.btn-lg { padding: 16px 30px; }
+.btn-arrow { display: inline-block; transition: transform 0.4s var(--ease-out); }
+.btn:hover .btn-arrow { transform: translateX(4px); }
+
+.menu-toggle { display: none; width: 44px; height: 44px; position: relative; }
+.menu-toggle span {
+  position: absolute; left: 10px; right: 10px; height: 1.5px;
+  background: var(--c-text); transition: all 0.3s var(--ease-out);
+}
+.menu-toggle span:nth-child(1) { top: 16px; }
+.menu-toggle span:nth-child(2) { top: 22px; }
+.menu-toggle span:nth-child(3) { top: 28px; }
+.menu-toggle.open span:nth-child(1) { top: 22px; transform: rotate(45deg); }
+.menu-toggle.open span:nth-child(2) { opacity: 0; }
+.menu-toggle.open span:nth-child(3) { top: 22px; transform: rotate(-45deg); }
+
+@media (max-width: 1100px) {
+  .nav-list { display: none; }
+  .phone-pill { display: none; }
+  .menu-toggle { display: block; }
+}
+
+/* Mobile menu */
+.mobile-menu {
+  position: fixed; inset: var(--header-h) 0 0 0; background: var(--c-bg); z-index: 89;
+  padding: 40px var(--pad); transform: translateY(-100%);
+  transition: transform 0.5s var(--ease-out); overflow-y: auto;
+}
+.mobile-menu.open { transform: translateY(0); }
+.mobile-menu .nav-link {
+  display: block; font-size: 28px; padding: 16px 0;
+  font-family: var(--f-display); font-weight: 600; border-bottom: 1px solid var(--c-border);
+}
+.mobile-menu-bottom {
+  margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--c-border);
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh; position: relative; display: flex; align-items: center;
+  padding: calc(var(--header-h) + 40px) var(--pad) 80px; overflow: hidden;
+}
+.hero-bg { position: absolute; inset: 0; z-index: 0; }
+.hero-bg::before {
+  content: ''; position: absolute; inset: 0;
+  background-image: url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/1801e3a95-5dcf-4a0d-a035-b6694fe2aa20.png');
+  background-size: cover; background-position: center;
+  filter: brightness(0.75) contrast(1.05); transform: scale(1.1);
+}
+[data-theme="dark"] .hero-bg::before { filter: brightness(0.3) contrast(1.1); }
+.hero-bg::after {
+  content: ''; position: absolute; inset: 0;
+  background: 
+    radial-gradient(ellipse at 20% 30%, rgba(168,125,46,0.18) 0%, transparent 50%),
+    linear-gradient(180deg, rgba(250,248,243,0.2) 0%, rgba(250,248,243,0.7) 60%, var(--c-bg) 100%);
+}
+[data-theme="dark"] .hero-bg::after {
+  background: 
+    radial-gradient(ellipse at 20% 30%, rgba(212,181,116,0.15) 0%, transparent 50%),
+    linear-gradient(180deg, rgba(7,7,10,0.4) 0%, rgba(7,7,10,0.6) 60%, var(--c-bg) 100%);
+}
+.hero-stars { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.hero-grid {
+  position: absolute; inset: 0; z-index: 1;
+  background-image: 
+    linear-gradient(rgba(168,125,46,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(168,125,46,0.08) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+}
+[data-theme="dark"] .hero-grid {
+  background-image: 
+    linear-gradient(rgba(212,181,116,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212,181,116,0.04) 1px, transparent 1px);
+}
+.hero-content { position: relative; z-index: 2; max-width: var(--max-w); margin: 0 auto; width: 100%; }
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 12px; padding: 8px 16px;
+  background: rgba(168,125,46,0.1); border: 1px solid rgba(168,125,46,0.25); border-radius: 100px;
+  font-family: var(--f-mono); font-size: 11px; text-transform: uppercase;
+  letter-spacing: 0.2em; color: var(--c-gold); backdrop-filter: blur(10px);
+}
+.hero-eyebrow-dot {
+  width: 6px; height: 6px; background: var(--c-gold); border-radius: 50%;
+  box-shadow: 0 0 10px var(--c-gold); animation: pulseGold 2s infinite;
+}
+@keyframes pulseGold {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.3); }
+}
+.hero-title {
+  font-family: var(--f-display); font-size: clamp(48px, 9vw, 140px); font-weight: 600;
+  line-height: 0.92; letter-spacing: -0.04em; margin-top: 20px;
+}
+.hero-title .line { display: block; overflow: hidden; padding-bottom: 0.1em; }
+.hero-title .line-inner { display: block; transform: translateY(110%); transition: transform 1s var(--ease-out); }
+body.loaded .hero-title .line-inner { transform: translateY(0); }
+.hero-title .line:nth-child(2) .line-inner { transition-delay: 0.1s; }
+.hero-title .line:nth-child(3) .line-inner { transition-delay: 0.2s; }
+.hero-title .italic { font-style: italic; font-weight: 300; }
+.hero-title .accent {
+  background: var(--grad-gold-text); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+}
+.hero-meta {
+  display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end;
+  justify-content: space-between; margin-top: 40px;
+  opacity: 0; transform: translateY(20px); transition: all 1s var(--ease-out) 0.5s;
+}
+body.loaded .hero-meta { opacity: 1; transform: translateY(0); }
+.hero-description { max-width: 460px; font-size: 16px; line-height: 1.6; color: var(--c-text-dim); }
+.hero-cta { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.hero-cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero-cta-note {
+  font-family: var(--f-mono); font-size: 11px; color: var(--c-text-mute);
+  text-transform: uppercase; letter-spacing: 0.15em;
+}
+.hero-stats {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px;
+  margin-top: 80px; padding-top: 32px; border-top: 1px solid var(--c-border);
+  opacity: 0; transition: opacity 1s var(--ease-out) 0.8s;
+}
+body.loaded .hero-stats { opacity: 1; }
+@media (max-width: 800px) { .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+.hero-stat-num {
+  font-family: var(--f-display); font-size: clamp(32px, 5vw, 56px); font-weight: 600;
+  line-height: 1; background: var(--grad-gold-text); -webkit-background-clip: text;
+  background-clip: text; -webkit-text-fill-color: transparent;
+  margin-bottom: 8px; letter-spacing: -0.02em;
+}
+.hero-stat-label { font-size: 12px; color: var(--c-text-dim); text-transform: uppercase; letter-spacing: 0.1em; line-height: 1.4; }
+.hero-scroll {
+  position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); z-index: 3;
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.3em;
+  color: var(--c-text-mute); text-transform: uppercase;
+}
+.hero-scroll-line {
+  width: 1px; height: 48px;
+  background: linear-gradient(180deg, var(--c-gold) 0%, transparent 100%);
+  position: relative; overflow: hidden;
+}
+.hero-scroll-line::after {
+  content: ''; position: absolute; top: -48px; left: 0; width: 100%; height: 48px;
+  background: linear-gradient(180deg, transparent, var(--c-gold));
+  animation: scrollDown 2s ease-in-out infinite;
+}
+@keyframes scrollDown { 0% { top: -48px; } 100% { top: 48px; } }
+
+/* Marquee */
+.marquee {
+  padding: 32px 0; border-top: 1px solid var(--c-border); border-bottom: 1px solid var(--c-border);
+  background: var(--c-bg-2); overflow: hidden; position: relative;
+}
+.marquee-track { display: flex; gap: 64px; animation: marqueeScroll 40s linear infinite; white-space: nowrap; }
+@keyframes marqueeScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.marquee-item {
+  display: flex; align-items: center; gap: 64px;
+  font-family: var(--f-display); font-size: 32px; font-weight: 300; letter-spacing: -0.01em;
+}
+.marquee-item .italic { font-style: italic; color: var(--c-gold); }
+.marquee-item .dot { color: var(--c-gold); font-size: 12px; }
+@media (max-width: 700px) { .marquee-item { font-size: 20px; gap: 32px; } }
+
+/* Generic section */
+section { position: relative; }
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--pad); }
+.section-pad { padding: 120px 0; }
+@media (max-width: 700px) { .section-pad { padding: 80px 0; } }
+.section-head {
+  display: flex; flex-wrap: wrap; justify-content: space-between;
+  align-items: flex-end; gap: 32px; margin-bottom: 60px;
+}
+.section-tag {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--f-mono); font-size: 11px; text-transform: uppercase;
+  letter-spacing: 0.2em; color: var(--c-gold); margin-bottom: 20px;
+}
+.section-tag::before { content: ''; width: 24px; height: 1px; background: var(--c-gold); }
+.section-title {
+  font-family: var(--f-display); font-size: clamp(36px, 6vw, 80px); font-weight: 500;
+  line-height: 1; letter-spacing: -0.03em; max-width: 900px;
+}
+.section-title .italic { font-style: italic; font-weight: 300; }
+.section-title .accent {
+  background: var(--grad-gold-text); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.section-intro { max-width: 480px; font-size: 16px; color: var(--c-text-dim); line-height: 1.6; }
+
+/* Manifesto */
+.manifesto { padding: 160px 0; background: var(--c-bg); position: relative; }
+.manifesto-text {
+  font-family: var(--f-display); font-size: clamp(24px, 3.5vw, 48px); font-weight: 300;
+  line-height: 1.3; letter-spacing: -0.02em; max-width: 1100px;
+}
+.manifesto-text .word { display: inline-block; transition: color 0.4s var(--ease-out); }
+.manifesto-text .word.dim { color: var(--c-text-mute); }
+.manifesto-text .word.gold {
+  background: var(--grad-gold-text); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; font-style: italic;
+}
+.manifesto-sig {
+  margin-top: 60px; display: flex; align-items: center; gap: 20px;
+  padding-top: 32px; border-top: 1px solid var(--c-border);
+  font-family: var(--f-mono); font-size: 12px; color: var(--c-text-dim);
+  text-transform: uppercase; letter-spacing: 0.15em;
+}
+.manifesto-sig-line { width: 40px; height: 1px; background: var(--c-gold); }
+
+/* =========================================================
+   UNIFIED CATALOG (Матеріали + Технології + Рішення + Портфоліо)
+   ========================================================= */
+.catalog-section { background: var(--c-bg-2); padding: 120px 0; position: relative; overflow: hidden; }
+.catalog-section::before {
+  content: ''; position: absolute; inset: 0; background: var(--grad-mesh); pointer-events: none;
+}
+
+.catalog-shell { position: relative; z-index: 1; }
+
+/* Categories tabs (top level) */
+.catalog-categories {
+  display: flex; gap: 8px; flex-wrap: wrap;
+  padding: 6px; background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: 100px; width: fit-content; margin-bottom: 40px;
+}
+.catalog-category {
+  padding: 10px 20px; border-radius: 100px;
+  font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--c-text-dim); cursor: none;
+  transition: all 0.3s var(--ease-out); white-space: nowrap;
+}
+.catalog-category:hover { color: var(--c-text); }
+.catalog-category.active {
+  background: var(--grad-gold); color: #fff; text-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 700px) {
+  .catalog-categories { width: 100%; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
+  .catalog-categories::-webkit-scrollbar { display: none; }
+}
+
+/* Catalog grid */
+.catalog-grid {
+  display: grid; grid-template-columns: 1fr 1.4fr; gap: 32px;
+}
+@media (max-width: 1000px) { .catalog-grid { grid-template-columns: 1fr; } }
+
+/* Items list (left) */
+.catalog-items {
+  display: flex; flex-direction: column; gap: 4px;
+  max-height: 720px; overflow-y: auto; padding-right: 8px;
+  scrollbar-width: thin;
+}
+
+.catalog-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 20px 16px; border-bottom: 1px solid var(--c-border);
+  cursor: none; transition: all 0.3s var(--ease-out);
+  text-align: left; width: 100%;
+}
+.catalog-item:hover { padding-left: 24px; border-bottom-color: var(--c-gold); }
+.catalog-item.active { padding-left: 28px; border-bottom-color: var(--c-gold); background: var(--c-surface-2); border-radius: 12px; }
+
+.catalog-item-main { flex: 1; display: flex; align-items: center; gap: 14px; min-width: 0; }
+
+.catalog-item-icon {
+  width: 44px; height: 44px; flex-shrink: 0;
+  background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 12px;
+  display: grid; place-items: center; font-size: 20px;
+  transition: all 0.3s var(--ease-out);
+}
+.catalog-item.active .catalog-item-icon {
+  background: var(--grad-gold); border-color: var(--c-gold);
+}
+
+.catalog-item-text { min-width: 0; flex: 1; }
+.catalog-item-name {
+  font-family: var(--f-display); font-size: 17px; font-weight: 500;
+  letter-spacing: -0.01em; margin-bottom: 2px;
+  transition: color 0.3s;
+}
+.catalog-item.active .catalog-item-name { color: var(--c-gold); }
+.catalog-item-desc {
+  font-size: 12px; color: var(--c-text-dim);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+.catalog-item-price {
+  font-family: var(--f-display); font-size: 14px; font-weight: 500;
+  color: var(--c-gold); white-space: nowrap;
+}
+
+/* Preview + slider (right) */
+.catalog-preview {
+  position: relative; border-radius: 24px; overflow: hidden;
+  background: var(--c-bg-3); border: 1px solid var(--c-border);
+  box-shadow: var(--shadow-lg);
+  aspect-ratio: 4/5;
+  min-height: 500px;
+}
+
+.catalog-preview-main {
+  position: absolute; inset: 0; background-size: cover; background-position: center;
+  transition: opacity 0.6s var(--ease-out);
+}
+
+.catalog-preview-badge {
+  position: absolute; top: 24px; left: 24px; z-index: 3;
+  padding: 6px 14px;
+  background: rgba(255,255,255,0.85); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.3); border-radius: 100px;
+  font-family: var(--f-mono); font-size: 10px; text-transform: uppercase;
+  letter-spacing: 0.15em; color: var(--c-gold-deep);
+}
+[data-theme="dark"] .catalog-preview-badge {
+  background: rgba(7,7,10,0.7); border-color: var(--c-border); color: var(--c-gold);
+}
+
+.catalog-preview-overlay {
+  position: absolute; inset: 0; z-index: 2;
+  background: linear-gradient(180deg, rgba(14,14,16,0) 30%, rgba(14,14,16,0.85) 100%);
+}
+
+.catalog-preview-info {
+  position: absolute; bottom: 0; left: 0; right: 0; z-index: 3;
+  padding: 28px; color: #fff;
+}
+
+.catalog-preview-name {
+  font-family: var(--f-display); font-size: 32px; font-weight: 500;
+  letter-spacing: -0.02em; margin-bottom: 8px; color: #fff;
+}
+.catalog-preview-desc { font-size: 14px; color: rgba(255,255,255,0.85); line-height: 1.5; margin-bottom: 16px; }
+
+.catalog-preview-meta {
+  display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 16px;
+  font-size: 13px; color: rgba(255,255,255,0.75);
+}
+.catalog-preview-meta span::before {
+  content: '◆'; color: var(--c-gold-2); margin-right: 6px; font-size: 8px; vertical-align: middle;
+}
+
+/* Thumbnail slider below main image */
+.catalog-thumbs {
+  display: flex; gap: 8px; align-items: center;
+}
+.catalog-thumb {
+  width: 56px; height: 56px; border-radius: 10px; overflow: hidden;
+  cursor: none; border: 2px solid transparent;
+  transition: all 0.3s var(--ease-out); flex-shrink: 0;
+  background-size: cover; background-position: center;
+  opacity: 0.6;
+}
+.catalog-thumb:hover { opacity: 1; }
+.catalog-thumb.active { border-color: var(--c-gold); opacity: 1; transform: scale(1.05); }
+
+.catalog-thumb-more {
+  width: 56px; height: 56px; border-radius: 10px;
+  background: rgba(255,255,255,0.1); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+  display: grid; place-items: center;
+  font-family: var(--f-mono); font-size: 11px; color: #fff;
+  cursor: none; transition: all 0.3s;
+}
+.catalog-thumb-more:hover { background: var(--c-gold); border-color: var(--c-gold); }
+
+/* Lightbox */
+.lightbox {
+  position: fixed; inset: 0; z-index: 9998;
+  background: rgba(7,7,10,0.96); backdrop-filter: blur(20px);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; visibility: hidden; transition: all 0.4s var(--ease-out);
+}
+.lightbox.open { opacity: 1; visibility: visible; }
+
+.lightbox-inner {
+  max-width: 90vw; max-height: 90vh; position: relative;
+  display: flex; align-items: center; justify-content: center;
+}
+.lightbox-image {
+  max-width: 90vw; max-height: 85vh;
+  border-radius: 16px; object-fit: contain;
+  background-size: contain; background-position: center; background-repeat: no-repeat;
+  min-width: 60vw; min-height: 50vh;
+}
+
+.lightbox-close {
+  position: absolute; top: 24px; right: 24px; z-index: 2;
+  width: 48px; height: 48px; border-radius: 50%;
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+  color: #fff; font-size: 20px;
+  display: grid; place-items: center; cursor: none;
+  transition: all 0.3s;
+}
+.lightbox-close:hover { background: var(--c-gold); border-color: var(--c-gold); transform: rotate(90deg); }
+
+.lightbox-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 56px; height: 56px; border-radius: 50%;
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+  color: #fff; font-size: 22px;
+  display: grid; place-items: center; cursor: none;
+  transition: all 0.3s; z-index: 2;
+}
+.lightbox-arrow:hover { background: var(--c-gold); border-color: var(--c-gold); }
+.lightbox-arrow.prev { left: 24px; }
+.lightbox-arrow.next { right: 24px; }
+
+.lightbox-counter {
+  position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%);
+  padding: 6px 14px; background: rgba(7,7,10,0.7); backdrop-filter: blur(10px);
+  border-radius: 100px; font-family: var(--f-mono); font-size: 11px;
+  letter-spacing: 0.15em; color: #fff; z-index: 2;
+}
+
+@media (max-width: 700px) {
+  .lightbox-arrow { width: 44px; height: 44px; font-size: 18px; }
+  .lightbox-arrow.prev { left: 12px; }
+  .lightbox-arrow.next { right: 12px; }
+  .lightbox-image { min-width: 90vw; }
+}
+
+/* =========================================================
+   ROOMS (Для яких приміщень)
+   ========================================================= */
+.rooms-section { background: var(--c-bg); }
+
+.rooms-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+}
+@media (max-width: 1000px) { .rooms-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 500px) { .rooms-grid { grid-template-columns: 1fr; } }
+
+.room-card {
+  position: relative; aspect-ratio: 3/4; border-radius: 20px; overflow: hidden;
+  cursor: none; transition: all 0.5s var(--ease-out);
+  box-shadow: var(--shadow-md);
+}
+.room-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+
+.room-card-img {
+  position: absolute; inset: 0; background-size: cover; background-position: center;
+  transition: transform 0.8s var(--ease-out);
+}
+.room-card:hover .room-card-img { transform: scale(1.08); }
+
+.room-card-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(14,14,16,0) 40%, rgba(14,14,16,0.9) 100%);
+}
+
+.room-card-info {
+  position: absolute; bottom: 0; left: 0; right: 0; padding: 24px; color: #fff; z-index: 2;
+}
+.room-card-icon { font-size: 28px; margin-bottom: 8px; }
+.room-card-name {
+  font-family: var(--f-display); font-size: 22px; font-weight: 500;
+  letter-spacing: -0.01em; margin-bottom: 4px; color: #fff;
+}
+.room-card-area {
+  font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.15em;
+  color: var(--c-gold-2); text-transform: uppercase; margin-bottom: 8px;
+}
+.room-card-rec {
+  font-size: 12px; color: rgba(255,255,255,0.8); line-height: 1.4;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+
+/* Feature room card */
+.room-card.feature {
+  grid-column: span 2; grid-row: span 2; aspect-ratio: auto;
+  background: var(--grad-gold); color: #fff;
+}
+.room-card.feature .room-card-overlay {
+  background: linear-gradient(135deg, rgba(168,125,46,0.5) 0%, rgba(14,14,16,0.7) 100%);
+}
+.room-card.feature .room-card-info { padding: 40px; }
+.room-card.feature .room-card-icon { font-size: 48px; margin-bottom: 16px; }
+.room-card.feature .room-card-name { font-size: 40px; line-height: 1; margin-bottom: 12px; }
+.room-card.feature .room-card-rec { font-size: 14px; color: rgba(255,255,255,0.9); -webkit-line-clamp: 4; }
+
+@media (max-width: 1000px) { .room-card.feature { grid-column: span 2; grid-row: span 1; aspect-ratio: 16/10; } }
+@media (max-width: 500px) { .room-card.feature { grid-column: span 1; aspect-ratio: 3/4; } .room-card.feature .room-card-name { font-size: 28px; } }
+
+/* =========================================================
+   CALCULATOR
+   ========================================================= */
+.calculator-section { background: var(--c-bg-2); position: relative; overflow: hidden; }
+.calculator-section::before {
+  content: ''; position: absolute; inset: 0;
+  background: 
+    radial-gradient(ellipse at 15% 20%, rgba(168,125,46,0.08) 0%, transparent 40%),
+    radial-gradient(ellipse at 85% 80%, rgba(201,160,74,0.06) 0%, transparent 40%);
+  pointer-events: none;
+}
+[data-theme="dark"] .calculator-section::before {
+  background: 
+    radial-gradient(ellipse at 15% 20%, rgba(212,181,116,0.1) 0%, transparent 40%),
+    radial-gradient(ellipse at 85% 80%, rgba(120,100,70,0.08) 0%, transparent 40%);
+}
+.calc-shell {
+  max-width: 1280px; margin: 0 auto;
+  background: var(--c-surface-solid); border: 1px solid var(--c-border);
+  border-radius: 32px; overflow: hidden; position: relative; box-shadow: var(--shadow-lg);
+}
+[data-theme="dark"] .calc-shell { background: linear-gradient(180deg, var(--c-bg-2), var(--c-bg-3)); }
+
+.calc-header {
+  padding: 32px 40px; display: flex; justify-content: space-between; align-items: center;
+  border-bottom: 1px solid var(--c-border); flex-wrap: wrap; gap: 16px;
+}
+.calc-title-block { display: flex; flex-direction: column; gap: 4px; }
+.calc-title-tag { font-family: var(--f-mono); font-size: 11px; color: var(--c-gold); letter-spacing: 0.2em; text-transform: uppercase; }
+.calc-title { font-family: var(--f-display); font-size: 24px; font-weight: 500; letter-spacing: -0.01em; }
+.calc-progress-wrap { display: flex; align-items: center; gap: 16px; font-family: var(--f-mono); font-size: 12px; color: var(--c-text-dim); }
+.calc-progress-bar { width: 200px; height: 2px; background: var(--c-border); border-radius: 2px; overflow: hidden; }
+@media (max-width: 700px) { .calc-progress-bar { width: 100px; } }
+.calc-progress-fill { height: 100%; background: var(--grad-gold); width: 11.11%; transition: width 0.6s var(--ease-out); }
+
+.calc-body { padding: 48px 40px; min-height: 520px; position: relative; }
+@media (max-width: 700px) { .calc-body { padding: 32px 24px; } .calc-header { padding: 24px; } }
+
+.calc-step { display: none; animation: calcFadeIn 0.5s var(--ease-out); }
+@keyframes calcFadeIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+.calc-step.active { display: block; }
+.calc-step-head { margin-bottom: 32px; }
+.calc-step-num { font-family: var(--f-mono); font-size: 11px; color: var(--c-gold); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 8px; }
+.calc-step-title {
+  font-family: var(--f-display); font-size: clamp(28px, 4vw, 42px); font-weight: 500;
+  letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 12px;
+}
+.calc-step-title .italic { font-style: italic; font-weight: 300; }
+.calc-step-title .accent {
+  background: var(--grad-gold-text); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.calc-step-desc { font-size: 15px; color: var(--c-text-dim); max-width: 640px; }
+
+.calc-options { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.calc-opt {
+  position: relative; padding: 20px; background: var(--c-surface);
+  border: 1px solid var(--c-border); border-radius: 16px; cursor: none; text-align: left;
+  transition: all 0.3s var(--ease-out); display: flex; flex-direction: column; gap: 12px;
+  overflow: hidden;
+}
+.calc-opt:hover { border-color: rgba(168,125,46,0.4); background: var(--c-surface-2); transform: translateY(-2px); }
+.calc-opt.selected { border-color: var(--c-gold); background: rgba(168,125,46,0.08); }
+[data-theme="dark"] .calc-opt.selected { background: rgba(212,181,116,0.06); }
+
+.calc-opt-icon {
+  width: 44px; height: 44px; background: var(--c-bg-3); border: 1px solid var(--c-border);
+  border-radius: 12px; display: grid; place-items: center; font-size: 20px; transition: all 0.3s;
+}
+.calc-opt.selected .calc-opt-icon { background: var(--c-gold); color: #fff; border-color: var(--c-gold); }
+.calc-opt-title { font-family: var(--f-display); font-size: 15px; font-weight: 500; letter-spacing: -0.01em; }
+.calc-opt-desc { font-size: 12px; color: var(--c-text-dim); line-height: 1.4; }
+.calc-opt-check {
+  position: absolute; top: 12px; right: 12px; width: 22px; height: 22px;
+  background: var(--c-gold); border-radius: 50%; display: grid; place-items: center;
+  color: #fff; font-size: 12px; opacity: 0; transform: scale(0.5);
+  transition: all 0.3s var(--ease-spring);
+}
+.calc-opt.selected .calc-opt-check { opacity: 1; transform: scale(1); }
+
+.geometry-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
+.geo-opt {
+  aspect-ratio: 1; background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: 14px; padding: 16px; cursor: none;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  transition: all 0.3s; color: var(--c-text-dim);
+}
+.geo-opt:hover { border-color: rgba(168,125,46,0.4); color: var(--c-text); }
+.geo-opt.selected { border-color: var(--c-gold); color: var(--c-gold); background: rgba(168,125,46,0.06); }
+.geo-opt svg { width: 100%; height: 50px; max-width: 80px; }
+.geo-opt-label { font-size: 12px; font-weight: 500; }
+
+.calc-inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.input-field-label {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 12px; font-family: var(--f-mono); color: var(--c-text-dim);
+  letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 10px;
+}
+.input-field {
+  width: 100%; padding: 16px 20px; background: var(--c-surface);
+  border: 1px solid var(--c-border); border-radius: 12px; color: var(--c-text);
+  font-size: 18px; font-family: var(--f-display); font-weight: 500; transition: all 0.3s;
+}
+.input-field:focus { outline: none; border-color: var(--c-gold); background: var(--c-surface-2); }
+.input-unit { font-family: var(--f-mono); font-size: 13px; color: var(--c-text-mute); }
+
+.color-palette { display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 10px; }
+.color-swatch-wrap { display: flex; flex-direction: column; gap: 6px; }
+.color-swatch {
+  aspect-ratio: 1; border-radius: 12px; cursor: none; border: 2px solid transparent;
+  transition: all 0.3s var(--ease-out); position: relative;
+  box-shadow: inset 0 0 0 1px rgba(10,10,10,0.08), var(--shadow-sm);
+}
+[data-theme="dark"] .color-swatch { box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08); }
+.color-swatch:hover { transform: scale(1.08); box-shadow: var(--shadow-md); }
+.color-swatch.selected {
+  border-color: var(--c-gold);
+  box-shadow: 0 0 0 3px var(--c-bg), 0 0 0 5px var(--c-gold);
+}
+.color-swatch.selected::after {
+  content: '✓'; position: absolute; inset: 0; display: grid; place-items: center;
+  color: white; font-weight: 700; text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+}
+.color-swatch-name { font-size: 11px; color: var(--c-text-dim); text-align: center; }
+
+.counter-list { display: flex; flex-direction: column; gap: 10px; }
+.counter-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 16px 20px; background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: 14px; transition: all 0.3s;
+}
+.counter-row:hover { border-color: rgba(168,125,46,0.3); }
+.counter-info { flex: 1; min-width: 0; }
+.counter-title { font-family: var(--f-display); font-size: 15px; font-weight: 500; margin-bottom: 2px; }
+.counter-sub { font-family: var(--f-mono); font-size: 11px; color: var(--c-text-dim); }
+.counter-controls {
+  display: flex; align-items: center; gap: 12px; background: var(--c-bg);
+  padding: 4px; border-radius: 100px; border: 1px solid var(--c-border); flex-shrink: 0;
+}
+.counter-btn {
+  width: 34px; height: 34px; border-radius: 50%;
+  display: grid; place-items: center; transition: all 0.3s; font-size: 16px;
+}
+.counter-btn:hover { background: var(--c-gold); color: #fff; }
+.counter-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+.counter-btn:disabled:hover { background: transparent; color: inherit; }
+.counter-value { width: 32px; text-align: center; font-family: var(--f-display); font-size: 16px; font-weight: 600; }
+
+.calc-footer {
+  padding: 24px 40px; border-top: 1px solid var(--c-border);
+  display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+@media (max-width: 700px) { .calc-footer { padding: 20px 24px; } }
+.calc-hint { font-family: var(--f-mono); font-size: 11px; color: var(--c-text-mute); letter-spacing: 0.1em; text-transform: uppercase; }
+.calc-nav-btns { display: flex; gap: 10px; }
+
+.calc-result { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: stretch; }
+@media (max-width: 900px) { .calc-result { grid-template-columns: 1fr; } }
+
+.result-breakdown { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 20px; padding: 32px; }
+.result-breakdown-title {
+  font-family: var(--f-display); font-size: 20px; font-weight: 500;
+  margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--c-border);
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+}
+.result-breakdown-title .tag { font-family: var(--f-mono); font-size: 10px; color: var(--c-gold); letter-spacing: 0.15em; text-transform: uppercase; }
+.result-list { display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px; }
+.result-item {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  font-size: 14px; padding-bottom: 12px; border-bottom: 1px dashed var(--c-border);
+}
+.result-item:last-child { border: 0; }
+.result-item-value { font-family: var(--f-display); font-weight: 500; white-space: nowrap; }
+.result-total {
+  padding-top: 20px; border-top: 2px solid var(--c-gold);
+  display: flex; justify-content: space-between; align-items: flex-end; gap: 12px;
+}
+.result-total-label { font-family: var(--f-mono); font-size: 11px; color: var(--c-text-dim); letter-spacing: 0.15em; text-transform: uppercase; }
+.result-total-value {
+  font-family: var(--f-display); font-size: clamp(32px, 5vw, 48px); font-weight: 600;
+  letter-spacing: -0.02em; line-height: 1;
+  background: var(--grad-gold-text); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.result-side { display: flex; flex-direction: column; gap: 16px; }
+.result-side-card {
+  background: var(--grad-gold); color: #fff; border-radius: 20px; padding: 28px; flex: 1;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
+  box-shadow: var(--shadow-lg);
+}
+.result-side-title { font-family: var(--f-display); font-size: 22px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.2; color: #fff; }
+.result-side-desc { font-size: 14px; color: rgba(255,255,255,0.85); line-height: 1.5; }
+.result-side-features { display: flex; flex-direction: column; gap: 8px; font-size: 13px; }
+.result-side-features li { display: flex; gap: 10px; align-items: center; }
+.result-side-features li::before {
+  content: '✓'; width: 20px; height: 20px; background: rgba(255,255,255,0.18); border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; font-size: 11px; flex-shrink: 0; color: #fff;
+}
+.result-side-btn {
+  background: #fff; color: var(--c-gold-deep); padding: 14px 24px; border-radius: 100px;
+  font-weight: 600; font-size: 14px; text-align: center; transition: all 0.4s var(--ease-out);
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+}
+.result-side-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+.result-disclaimer { font-family: var(--f-mono); font-size: 11px; color: var(--c-text-mute); line-height: 1.5; letter-spacing: 0.05em; }
+
+/* =========================================================
+   PROCESS
+   ========================================================= */
+.process-section { background: var(--c-bg); }
+.timeline { position: relative; display: flex; flex-direction: column; gap: 40px; }
+.timeline::before {
+  content: ''; position: absolute; left: 60px; top: 0; bottom: 0; width: 1px;
+  background: linear-gradient(180deg, var(--c-gold) 0%, var(--c-border) 50%, transparent 100%);
+}
+@media (max-width: 800px) { .timeline::before { left: 30px; } }
+.timeline-item { display: grid; grid-template-columns: 120px 1fr; gap: 40px; position: relative; }
+@media (max-width: 800px) { .timeline-item { grid-template-columns: 60px 1fr; gap: 24px; } }
+.timeline-marker { display: flex; flex-direction: column; align-items: center; gap: 12px; padding-top: 8px; }
+.timeline-num {
+  width: 60px; height: 60px; background: var(--c-surface-solid);
+  border: 1px solid var(--c-border); border-radius: 50%;
+  display: grid; place-items: center; font-family: var(--f-display);
+  font-size: 18px; font-weight: 600; color: var(--c-gold);
+  position: relative; z-index: 1; transition: all 0.4s var(--ease-out);
+}
+[data-theme="dark"] .timeline-num { background: var(--c-bg-3); }
+@media (max-width: 800px) { .timeline-num { width: 44px; height: 44px; font-size: 14px; } }
+.timeline-item:hover .timeline-num { background: var(--c-gold); color: #fff; border-color: var(--c-gold); transform: scale(1.08); }
+.timeline-content {
+  background: var(--c-surface-solid); border: 1px solid var(--c-border);
+  border-radius: 20px; padding: 32px; transition: all 0.4s var(--ease-out); box-shadow: var(--shadow-sm);
+}
+[data-theme="dark"] .timeline-content { background: var(--c-surface); }
+.timeline-item:hover .timeline-content { border-color: rgba(168,125,46,0.3); transform: translateX(4px); box-shadow: var(--shadow-md); }
+.timeline-title { font-family: var(--f-display); font-size: 24px; font-weight: 500; letter-spacing: -0.01em; margin-bottom: 10px; }
+.timeline-desc { font-size: 15px; color: var(--c-text-dim); line-height: 1.6; margin-bottom: 16px; }
+.timeline-meta { display: flex; flex-wrap: wrap; gap: 12px; }
+.timeline-chip {
+  padding: 4px 10px; background: var(--c-bg-2); border: 1px solid var(--c-border); border-radius: 100px;
+  font-family: var(--f-mono); font-size: 11px; color: var(--c-text-dim); letter-spacing: 0.05em;
+}
+
+/* =========================================================
+   TESTIMONIALS (Grid on desktop, Slider on mobile)
+   ========================================================= */
+.testimonials-section { background: var(--c-bg-2); }
+.testimonials-track { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+@media (max-width: 900px) {
+  .testimonials-track {
+    grid-template-columns: none; display: flex;
+    overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    gap: 16px; padding-bottom: 24px; scrollbar-width: none;
+  }
+  .testimonials-track::-webkit-scrollbar { display: none; }
+  .testimonial-card { flex: 0 0 85vw; max-width: 400px; scroll-snap-align: center; }
+}
+.testimonial-card {
+  background: var(--c-surface-solid); border: 1px solid var(--c-border); border-radius: 24px;
+  padding: 32px; transition: all 0.5s var(--ease-out);
+  display: flex; flex-direction: column; gap: 24px; box-shadow: var(--shadow-sm);
+}
+[data-theme="dark"] .testimonial-card { background: var(--c-surface); }
+.testimonial-card:hover { border-color: rgba(168,125,46,0.3); transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.testimonial-rating { display: flex; gap: 4px; color: var(--c-gold); font-size: 16px; }
+.testimonial-text {
+  font-family: var(--f-display); font-size: 17px; font-weight: 400;
+  line-height: 1.5; letter-spacing: -0.01em; color: var(--c-text);
+}
+.testimonial-author {
+  display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid var(--c-border);
+}
+.testimonial-avatar {
+  width: 48px; height: 48px; border-radius: 50%; background: var(--grad-gold);
+  display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 16px; flex-shrink: 0;
+}
+.testimonial-author-info { flex: 1; min-width: 0; }
+.testimonial-name { font-family: var(--f-display); font-weight: 500; font-size: 15px; margin-bottom: 2px; }
+.testimonial-role { font-size: 12px; color: var(--c-text-dim); font-family: var(--f-mono); letter-spacing: 0.05em; }
+.testimonials-indicators { display: none; justify-content: center; gap: 8px; margin-top: 24px; }
+@media (max-width: 900px) { .testimonials-indicators { display: flex; } }
+.testimonials-indicators .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--c-border-strong); transition: all 0.3s; }
+.testimonials-indicators .dot.active { width: 24px; border-radius: 3px; background: var(--c-gold); }
+
+/* =========================================================
+   FAQ (без sticky side, щоб не перекривало питання)
+   ========================================================= */
+.faq-section { background: var(--c-bg); }
+.faq-layout { display: grid; grid-template-columns: 1fr 1.5fr; gap: 80px; align-items: flex-start; }
+@media (max-width: 900px) { .faq-layout { grid-template-columns: 1fr; gap: 40px; } }
+.faq-side { position: relative; }
+.faq-side-title {
+  font-family: var(--f-display); font-size: clamp(32px, 4vw, 48px); font-weight: 500;
+  letter-spacing: -0.02em; line-height: 1; margin-bottom: 20px;
+}
+.faq-side-desc { font-size: 15px; color: var(--c-text-dim); line-height: 1.6; margin-bottom: 32px; }
+.faq-contact {
+  padding: 24px; background: var(--c-surface-solid); border: 1px solid var(--c-border);
+  border-radius: 20px; box-shadow: var(--shadow-sm);
+}
+[data-theme="dark"] .faq-contact { background: var(--c-surface); }
+.faq-contact-title { font-family: var(--f-display); font-size: 18px; font-weight: 500; margin-bottom: 8px; }
+.faq-contact-desc { font-size: 13px; color: var(--c-text-dim); margin-bottom: 16px; }
+.faq-list { display: flex; flex-direction: column; }
+.faq-item { border-bottom: 1px solid var(--c-border); }
+.faq-q {
+  width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px;
+  padding: 24px 0; text-align: left; transition: color 0.3s;
+}
+.faq-q:hover { color: var(--c-gold); }
+.faq-q-text { font-family: var(--f-display); font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; }
+.faq-q-icon {
+  width: 36px; height: 36px; border: 1px solid var(--c-border); border-radius: 50%;
+  display: grid; place-items: center; font-size: 16px; flex-shrink: 0;
+  transition: all 0.4s var(--ease-out);
+}
+.faq-item.open .faq-q-icon { background: var(--c-gold); color: #fff; border-color: var(--c-gold); transform: rotate(135deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.5s var(--ease-out); }
+.faq-item.open .faq-a { max-height: 400px; }
+.faq-a-inner { padding: 0 0 24px 0; font-size: 15px; color: var(--c-text-dim); line-height: 1.65; max-width: 700px; }
+.faq-a-inner strong { color: var(--c-text); font-weight: 600; }
+
+/* CTA */
+.cta-section { padding: 120px 0; position: relative; overflow: hidden; }
+.cta-shell {
+  position: relative; background: var(--grad-gold); color: #fff; border-radius: 40px;
+  padding: 80px var(--pad); text-align: center; overflow: hidden; box-shadow: var(--shadow-lg);
+}
+.cta-shell::before {
+  content: ''; position: absolute; inset: 0;
+  background: 
+    radial-gradient(ellipse at 20% 20%, rgba(255,255,255,0.2) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(0,0,0,0.15) 0%, transparent 50%);
+  pointer-events: none;
+}
+.cta-shell::after {
+  content: ''; position: absolute; inset: 0;
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
+  background-size: 60px 60px; pointer-events: none;
+}
+.cta-inner { position: relative; z-index: 1; }
+.cta-eyebrow {
+  display: inline-block; padding: 6px 14px; background: rgba(255,255,255,0.18); border-radius: 100px;
+  font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  margin-bottom: 24px; color: #fff;
+}
+.cta-title {
+  font-family: var(--f-display); font-size: clamp(40px, 7vw, 96px); font-weight: 500;
+  letter-spacing: -0.04em; line-height: 1; max-width: 900px; margin: 0 auto 24px; color: #fff;
+}
+.cta-title .italic { font-style: italic; font-weight: 300; }
+.cta-desc { font-size: 18px; max-width: 600px; margin: 0 auto 40px; color: rgba(255,255,255,0.88); }
+.cta-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px; }
+.cta-btn-dark { background: #fff; color: var(--c-gold-deep); }
+.cta-btn-dark:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+.cta-btn-outline-dark { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.5); }
+.cta-btn-outline-dark:hover { background: #fff; color: var(--c-gold-deep); border-color: #fff; }
+.cta-trust {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 24px;
+  font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.15em;
+  text-transform: uppercase; color: rgba(255,255,255,0.85);
+}
+.cta-trust span::before { content: '✓'; margin-right: 6px; font-weight: 700; }
+
+/* Footer */
+.site-footer { background: var(--c-bg); padding: 80px 0 40px; border-top: 1px solid var(--c-border); }
+.footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 64px; }
+@media (max-width: 1100px) { .footer-top { grid-template-columns: 2fr 1fr 1fr; } }
+@media (max-width: 700px) { .footer-top { grid-template-columns: 1fr 1fr; gap: 32px; } }
+@media (max-width: 500px) { .footer-top { grid-template-columns: 1fr; } }
+.footer-brand { max-width: 360px; }
+.footer-logo {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--f-display); font-size: 18px; font-weight: 700; letter-spacing: 0.12em;
+  margin-bottom: 20px;
+}
+.footer-logo-mark {
+  width: 42px; height: 42px; background: var(--grad-gold); border-radius: 11px;
+  display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 18px;
+}
+.footer-desc { font-size: 14px; color: var(--c-text-dim); line-height: 1.6; margin-bottom: 24px; }
+.footer-socials { display: flex; gap: 8px; }
+.social-btn {
+  width: 40px; height: 40px; border: 1px solid var(--c-border); border-radius: 12px;
+  display: grid; place-items: center; font-size: 14px; transition: all 0.3s;
+}
+.social-btn:hover { background: var(--c-gold); color: #fff; border-color: var(--c-gold); transform: translateY(-2px); }
+.footer-col-title { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--c-gold); margin-bottom: 20px; }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-link { font-size: 14px; color: var(--c-text-dim); transition: all 0.3s; display: inline-block; }
+.footer-link:hover { color: var(--c-text); transform: translateX(4px); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 32px; border-top: 1px solid var(--c-border); flex-wrap: wrap; gap: 24px;
+}
+.footer-copy { font-family: var(--f-mono); font-size: 11px; color: var(--c-text-mute); letter-spacing: 0.1em; }
+.footer-legal { display: flex; gap: 24px; font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.1em; }
+.footer-legal a { color: var(--c-text-mute); transition: color 0.3s; }
+.footer-legal a:hover { color: var(--c-gold); }
+
+.footer-theme-toggle {
+  display: flex; align-items: center; gap: 12px; padding: 10px 16px;
+  background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 100px;
+  font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--c-text-dim); transition: all 0.3s var(--ease-out);
+}
+.footer-theme-toggle:hover { border-color: var(--c-gold); color: var(--c-gold); }
+
+/* Reveal */
+.reveal { opacity: 0; transform: translateY(40px); transition: opacity 1s var(--ease-out), transform 1s var(--ease-out); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+
+@media (max-width: 700px) {
+  .hero-title { font-size: clamp(44px, 12vw, 72px); }
+  .section-head { flex-direction: column; align-items: flex-start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-logo">
+    <div class="preloader-mark">N</div>
+    <div>
+      <div>NOVA STELYA</div>
+      <div style="font-family:var(--f-mono); font-size:10px; letter-spacing:0.3em; color:var(--c-text-dim); margin-top:4px;">EST · 2013 · UKRAINE</div>
+    </div>
+  </div>
+  <div class="preloader-progress">
+    <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+    <div class="preloader-status">
+      <span id="preloaderStatus">INITIALIZING</span>
+      <span id="preloaderPercent">0%</span>
+    </div>
+  </div>
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress"><div class="scroll-progress-bar" id="scrollBar"></div></div>
+
+<!-- Section nav dots -->
+<nav class="section-nav" id="sectionNav" aria-label="Секції сайту">
+  <a href="#hero" class="section-nav-item active" data-label="Головна" data-section="hero"></a>
+  <a href="#catalog" class="section-nav-item" data-label="Види стель" data-section="catalog"></a>
+  <a href="#rooms" class="section-nav-item" data-label="Приміщення" data-section="rooms"></a>
+  <a href="#calculator" class="section-nav-item" data-label="Калькулятор" data-section="calculator"></a>
+  <a href="#process" class="section-nav-item" data-label="Процес" data-section="process"></a>
+  <a href="#faq" class="section-nav-item" data-label="FAQ" data-section="faq"></a>
+  <a href="#contact" class="section-nav-item" data-label="Контакти" data-section="contact"></a>
+</nav>
+
+<!-- Header (без перемикача теми) -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#hero" class="logo" data-hover>
+      <div class="logo-mark">N</div>
+      <div class="logo-text">NOVA STELYA</div>
+    </a>
+
+    <nav class="nav-primary" aria-label="Головна навігація">
+      <ul class="nav-list">
+        <li><a href="#catalog" class="nav-link" data-hover>Види стель</a></li>
+        <li><a href="#rooms" class="nav-link" data-hover>Приміщення</a></li>
+        <li><a href="#calculator" class="nav-link" data-hover>Калькулятор</a></li>
+        <li><a href="#process" class="nav-link" data-hover>Процес</a></li>
+        <li><a href="#faq" class="nav-link" data-hover>FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-meta">
+      <a href="tel:+380501234567" class="phone-pill" data-hover>
+        <span class="phone-dot"></span>+38 (050) 123-45-67
+      </a>
+      <a href="#contact" class="btn btn-gold" data-hover>
+        Замовити замір <span class="btn-arrow">→</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu (без перемикача теми) -->
+<nav class="mobile-menu" id="mobileMenu">
+  <a href="#catalog" class="nav-link">Види стель</a>
+  <a href="#rooms" class="nav-link">Приміщення</a>
+  <a href="#calculator" class="nav-link">Калькулятор</a>
+  <a href="#process" class="nav-link">Процес</a>
+  <a href="#faq" class="nav-link">FAQ</a>
+  <a href="#contact" class="nav-link">Контакти</a>
+  <div class="mobile-menu-bottom">
+    <a href="tel:+380501234567" class="btn btn-gold btn-lg" style="width:100%;">
+      📞 +38 (050) 123-45-67
+    </a>
+  </div>
+</nav>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <canvas class="hero-stars" id="heroStars"></canvas>
+  <div class="hero-grid"></div>
+
+  <div class="hero-content">
+    <div>
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-dot"></span>
+        STUDIO · SINCE 2013 · DNIEPR UKRAINE
+      </div>
+    </div>
+    <h1 class="hero-title">
+      <span class="line"><span class="line-inner">Архітектура</span></span>
+      <span class="line"><span class="line-inner">стель <span class="italic">нового</span></span></span>
+      <span class="line"><span class="line-inner"><span class="accent">покоління.</span></span></span>
+    </h1>
+    <div class="hero-meta">
+      <p class="hero-description">
+        Ми не встановлюємо стелі. Ми створюємо простір. Преміальні рішення від лідера українського ринку — від класичного матового ПВХ до архітектурного світлового дизайну.
+      </p>
+      <div class="hero-cta">
+        <div class="hero-cta-row">
+          <a href="#calculator" class="btn btn-gold btn-xl" data-hover>
+            Розрахувати вартість <span class="btn-arrow">→</span>
+          </a>
+          <a href="#catalog" class="btn btn-ghost btn-xl" data-hover>
+            Переглянути види
+          </a>
+        </div>
+        <span class="hero-cta-note">⌘ 9 кроків · точність 99.9% · безкоштовний замір</span>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num" data-counter="12">0</div>
+        <div class="hero-stat-label">років на<br/>ринку України</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" data-counter="8500" data-suffix="+">0</div>
+        <div class="hero-stat-label">реалізованих<br/>об'єктів</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" data-counter="15">0</div>
+        <div class="hero-stat-label">років<br/>гарантії</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" data-counter="150" data-suffix="+">0</div>
+        <div class="hero-stat-label">відтінків та<br/>текстур</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <span>SCROLL</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-item">
+      <span>ПВХ матовий</span><span class="dot">◆</span>
+      <span class="italic">Глянець</span><span class="dot">◆</span>
+      <span>Сатин</span><span class="dot">◆</span>
+      <span class="italic">Descor</span><span class="dot">◆</span>
+      <span>Clipso</span><span class="dot">◆</span>
+      <span class="italic">Парящі стелі</span><span class="dot">◆</span>
+      <span>Світлові лінії</span><span class="dot">◆</span>
+      <span class="italic">Зоряне небо</span><span class="dot">◆</span>
+      <span>Фотодрук</span><span class="dot">◆</span>
+      <span class="italic">Тіньовий профіль</span><span class="dot">◆</span>
+    </div>
+    <div class="marquee-item">
+      <span>ПВХ матовий</span><span class="dot">◆</span>
+      <span class="italic">Глянець</span><span class="dot">◆</span>
+      <span>Сатин</span><span class="dot">◆</span>
+      <span class="italic">Descor</span><span class="dot">◆</span>
+      <span>Clipso</span><span class="dot">◆</span>
+      <span class="italic">Парящі стелі</span><span class="dot">◆</span>
+      <span>Світлові лінії</span><span class="dot">◆</span>
+      <span class="italic">Зоряне небо</span><span class="dot">◆</span>
+      <span>Фотодрук</span><span class="dot">◆</span>
+      <span class="italic">Тіньовий профіль</span><span class="dot">◆</span>
+    </div>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<section class="manifesto">
+  <div class="container">
+    <p class="manifesto-text" id="manifestoText">
+      Стеля — це <span class="gold">п'ята стіна</span> вашого простору. Ми віримо, що вона заслуговує на таку ж увагу, як підлога, стіни та меблі. За <span class="gold">12 років</span> ми перетворили звичайний монтаж на <span class="gold">архітектурне мистецтво</span> — поєднуючи європейські матеріали, інноваційні технології та бездоганний сервіс.
+    </p>
+    <div class="manifesto-sig">
+      <div class="manifesto-sig-line"></div>
+      NOVA STELYA · MANIFESTO · 2013—2026
+    </div>
+  </div>
+</section>
+
+<!-- UNIFIED CATALOG (Матеріали + Технології + Портфоліо) -->
+<section class="catalog-section" id="catalog">
+  <div class="container catalog-shell">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-tag">01 — ВИДИ СТЕЛЬ</div>
+        <h2 class="section-title">Все, що ми <span class="italic">вміємо</span><br/>на <span class="accent">живих прикладах</span></h2>
+      </div>
+      <p class="section-intro">
+        Оберіть категорію, потім конкретний вид — побачите опис, характеристики та реальні роботи з нашого портфоліо.
+      </p>
+    </div>
+
+    <!-- Top-level categories -->
+    <div class="catalog-categories reveal reveal-delay-1" id="catalogCategories">
+      <button class="catalog-category active" data-category="materials">Матеріали</button>
+      <button class="catalog-category" data-category="tech">Технології</button>
+      <button class="catalog-category" data-category="solutions">Рішення</button>
+    </div>
+
+    <!-- Grid: items + preview -->
+    <div class="catalog-grid reveal reveal-delay-2">
+      <div class="catalog-items" id="catalogItems"></div>
+      <div class="catalog-preview" id="catalogPreview">
+        <div class="catalog-preview-badge" id="cpBadge">PVC MATTE</div>
+        <div class="catalog-preview-main" id="cpMain" style="background-image:url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/10e834e91-4fd1-437e-8481-580f0f86cb10.png');"></div>
+        <div class="catalog-preview-overlay"></div>
+        <div class="catalog-preview-info">
+          <h3 class="catalog-preview-name" id="cpName">Матовий ПВХ</h3>
+          <p class="catalog-preview-desc" id="cpDesc">Класичне рівне покриття, що імітує ідеально пофарбовану стелю. Без відблисків, довговічне, доступне у 150+ відтінках.</p>
+          <div class="catalog-preview-meta" id="cpMeta">
+            <span>від 280 ₴/м²</span>
+            <span>Гарантія 15 років</span>
+            <span>150+ кольорів</span>
+          </div>
+          <div class="catalog-thumbs" id="cpThumbs"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="rooms-section section-pad" id="rooms">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-tag">02 — ПРИМІЩЕННЯ</div>
+        <h2 class="section-title">Для кожної <span class="italic">кімнати</span><br/>своє <span class="accent">ідеальне рішення</span></h2>
+      </div>
+      <p class="section-intro">
+        Ми знаємо специфіку кожного приміщення. Рекомендації ґрунтуються на 8500+ реалізованих об'єктах по всій Україні.
+      </p>
+    </div>
+
+    <div class="rooms-grid">
+      <article class="room-card feature reveal">
+        <div class="room-card-img" style="background-image:url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/1801e3a95-5dcf-4a0d-a035-b6694fe2aa20.png');"></div>
+        <div class="room-card-overlay"></div>
+        <div class="room-card-info">
+          <div class="room-card-icon">🏛️</div>
+          <h3 class="room-card-name">Вітальня</h3>
+          <div class="room-card-area">від 12 м² · центр дому</div>
+          <p class="room-card-rec">Преміум сегмент: парящі стелі, світлові лінії, сатиновий ПВХ або тканинний Descor. Тут збирається вся родина — обираємо WOW-ефект.</p>
+        </div>
+      </article>
+
+      <article class="room-card reveal reveal-delay-1">
+        <div class="room-card-img" style="background-image:url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/10e834e91-4fd1-437e-8481-580f0f86cb10.png');"></div>
+        <div class="room-card-overlay"></div>
+        <div class="room-card-info">
+          <div class="room-card-icon">🛏️</div>
+          <h3 class="room-card-name">Спальня</h3>
+          <div class="room-card-area">від 9 м² · зона відпочинку</div>
+          <p class="room-card-rec">Матовий ПВХ, зоряне небо, тканинні стелі. Спокійні відтінки, мінімум відблисків.</p>
+        </div>
+      </article>
+
+      <article class="room-card reveal reveal-delay-2">
+        <div class="room-card-img" style="background-image:url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/11bfa0062-bea7-4c3a-87c7-6783fc4ce86c.png');"></div>
+        <div class="room-card-overlay"></div>
+        <div class="room-card-info">
+          <div class="room-card-icon">🍳</div>
+          <h3 class="room-card-name">Кухня</h3>
+          <div class="room-card-area">від 6 м² · жир + пара</div>
+          <p class="room-card-rec">Глянцевий ПВХ — легко миється, не вбирає запахи. Рекомендовано вбудовану вентиляцію.</p>
+        </div>
+      </article>
+
+      <article class="room-card reveal reveal-delay-3">
+        <div class="room-card-img" style="background-image:url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/177ada8fb-6476-4607-88bc-e08af5a1b27b.png');"></div>
+        <div class="room-card-overlay"></div>
+        <div class="room-card-info">
+          <div class="room-card-icon">🚿</div>
+          <h3 class="room-card-name">Ванна</h3>
+          <div class="room-card-area">від 3 м² · волога</div>
+          <p class="room-card-rec">Вологостійкий ПВХ. Витримує 100 л води при затопленні. Зоряне небо — ТОП-вибір.</p>
+        </div>
+      </article>
+
+      <article class="room-card reveal">
+        <div class="room-card-img" style="background-image:url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/14f5cad81-704b-42e9-9933-396a78664180.png');"></div>
+        <div class="room-card-overlay"></div>
+        <div class="room-card-info">
+          <div class="room-card-icon">🎨</div>
+          <h3 class="room-card-name">Дитяча</h3>
+          <div class="room-card-area">від 8 м² · екологія</div>
+          <p class="room-card-rec">Сертифіковані еко-матеріали, фотодрук з улюбленими героями, м'яке розсіяне світло.</p>
+        </div>
+      </article>
+
+      <article class="room-card reveal reveal-delay-1">
+        <div class="room-card-img" style="background-image:url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/16ad593ee-8e03-4dc6-b867-7ff62ff58c08.png');"></div>
+        <div class="room-card-overlay"></div>
+        <div class="room-card-info">
+          <div class="room-card-icon">🚪</div>
+          <h3 class="room-card-name">Передпокій</h3>
+          <div class="room-card-area">від 4 м² · перше враження</div>
+          <p class="room-card-rec">Глянець для візуального збільшення або паряща стеля з LED для вау-ефекту.</p>
+        </div>
+      </article>
+
+      <article class="room-card reveal reveal-delay-2">
+        <div class="room-card-img" style="background-image:url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/1801e3a95-5dcf-4a0d-a035-b6694fe2aa20.png');"></div>
+        <div class="room-card-overlay"></div>
+        <div class="room-card-info">
+          <div class="room-card-icon">💼</div>
+          <h3 class="room-card-name">Офіс / кабінет</h3>
+          <div class="room-card-area">від 10 м² · продуктивність</div>
+          <p class="room-card-rec">Тіньовий профіль, світлові лінії, Clipso. Мінімум відблисків, максимум концентрації.</p>
+        </div>
+      </article>
+
+      <article class="room-card reveal reveal-delay-3">
+        <div class="room-card-img" style="background-image:url('https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/14f5cad81-704b-42e9-9933-396a78664180.png');"></div>
+        <div class="room-card-overlay"></div>
+        <div class="room-card-info">
+          <div class="room-card-icon">🏬</div>
+          <h3 class="room-card-name">HoReCa / салон</h3>
+          <div class="room-card-area">від 30 м² · бізнес</div>
+          <p class="room-card-rec">Архітектурні рішення: світлові лінії, фотодрук, дворівневі. Клієнти запам'ятають інтер'єр.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section class="calculator-section section-pad" id="calculator">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-tag">03 — КАЛЬКУЛЯТОР</div>
+        <h2 class="section-title">Розрахунок за <span class="italic">9 кроків</span><br/>з точністю <span class="accent">99.9%</span></h2>
+      </div>
+      <p class="section-intro">
+        Враховуємо геометрію, тип приміщення, матеріал, колір, освітлення, профіль та всі додаткові елементи. Ціна після заміру збіжиться з калькулятором.
+      </p>
+    </div>
+
+    <div class="calc-shell reveal">
+      <div class="calc-header">
+        <div class="calc-title-block">
+          <div class="calc-title-tag">PRECISION CALCULATOR v3.0</div>
+          <div class="calc-title">Розрахунок вартості</div>
+        </div>
+        <div class="calc-progress-wrap">
+          <span id="calcProgressText">КРОК 01 / 09</span>
+          <div class="calc-progress-bar"><div class="calc-progress-fill" id="calcProgressFill"></div></div>
+        </div>
+      </div>
+
+      <div class="calc-body">
+        <!-- STEP 1 -->
+        <div class="calc-step active" data-step="1">
+          <div class="calc-step-head">
+            <div class="calc-step-num">КРОК 01</div>
+            <h3 class="calc-step-title">Тип <span class="italic">приміщення</span></h3>
+            <p class="calc-step-desc">Це впливає на специфіку монтажу, вимоги до матеріалів та вологостійкість.</p>
+          </div>
+          <div class="calc-options" data-group="room">
+            <button class="calc-opt selected" data-value="living" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">🛋️</div><div><div class="calc-opt-title">Вітальня</div><div class="calc-opt-desc">Від 12 м² · житлова зона</div></div></button>
+            <button class="calc-opt" data-value="bedroom" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">🛏️</div><div><div class="calc-opt-title">Спальня</div><div class="calc-opt-desc">Від 9 м² · зона відпочинку</div></div></button>
+            <button class="calc-opt" data-value="kitchen" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">🍳</div><div><div class="calc-opt-title">Кухня</div><div class="calc-opt-desc">Від 6 м² · волога + жир</div></div></button>
+            <button class="calc-opt" data-value="bathroom" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">🚿</div><div><div class="calc-opt-title">Ванна</div><div class="calc-opt-desc">Від 3 м² · вологостійка</div></div></button>
+            <button class="calc-opt" data-value="kids" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">🎨</div><div><div class="calc-opt-title">Дитяча</div><div class="calc-opt-desc">Від 8 м² · екологічна</div></div></button>
+            <button class="calc-opt" data-value="hallway" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">🚪</div><div><div class="calc-opt-title">Передпокій</div><div class="calc-opt-desc">Від 4 м²</div></div></button>
+            <button class="calc-opt" data-value="office" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">💼</div><div><div class="calc-opt-title">Офіс</div><div class="calc-opt-desc">Від 10 м² · комерція</div></div></button>
+            <button class="calc-opt" data-value="commercial" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">🏬</div><div><div class="calc-opt-title">HoReCa / комерція</div><div class="calc-opt-desc">Ресторан, салон, магазин</div></div></button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="calc-step" data-step="2">
+          <div class="calc-step-head">
+            <div class="calc-step-num">КРОК 02</div>
+            <h3 class="calc-step-title"><span class="italic">Геометрія</span> приміщення</h3>
+            <p class="calc-step-desc">Форма впливає на розкрій полотна, периметр профілю та кількість кутів.</p>
+          </div>
+          <div class="geometry-grid" data-group="geometry">
+            <button class="geo-opt selected" data-value="rectangle" data-hover><svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="12" width="64" height="36"/></svg><span class="geo-opt-label">Прямокутник</span></button>
+            <button class="geo-opt" data-value="square" data-hover><svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="16" y="6" width="48" height="48"/></svg><span class="geo-opt-label">Квадрат</span></button>
+            <button class="geo-opt" data-value="lshape" data-hover><svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8,8 L48,8 L48,32 L72,32 L72,52 L8,52 Z"/></svg><span class="geo-opt-label">Г-подібна</span></button>
+            <button class="geo-opt" data-value="tshape" data-hover><svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8,8 L72,8 L72,28 L52,28 L52,52 L28,52 L28,28 L8,28 Z"/></svg><span class="geo-opt-label">Т-подібна</span></button>
+            <button class="geo-opt" data-value="circle" data-hover><svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="40" cy="30" r="24"/></svg><span class="geo-opt-label">Кругла</span></button>
+            <button class="geo-opt" data-value="oval" data-hover><svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="40" cy="30" rx="34" ry="22"/></svg><span class="geo-opt-label">Овал</span></button>
+            <button class="geo-opt" data-value="polygon" data-hover><svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="40,4 72,20 76,48 52,56 20,50 4,24"/></svg><span class="geo-opt-label">Багатокутник</span></button>
+            <button class="geo-opt" data-value="complex" data-hover><svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8,14 L32,8 L58,14 L72,26 L66,46 L44,56 L22,50 L8,38 Z"/></svg><span class="geo-opt-label">Складна</span></button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="calc-step" data-step="3">
+          <div class="calc-step-head">
+            <div class="calc-step-num">КРОК 03</div>
+            <h3 class="calc-step-title">Точні <span class="accent">розміри</span></h3>
+            <p class="calc-step-desc">Введіть розміри — калькулятор автоматично порахує площу та периметр з урахуванням геометрії.</p>
+          </div>
+          <div class="calc-inputs">
+            <div class="input-field-wrap"><label class="input-field-label" for="calcLength">ДОВЖИНА <span class="input-unit">м</span></label><input type="number" id="calcLength" class="input-field" value="5.0" min="1" max="50" step="0.1"></div>
+            <div class="input-field-wrap"><label class="input-field-label" for="calcWidth">ШИРИНА <span class="input-unit">м</span></label><input type="number" id="calcWidth" class="input-field" value="4.0" min="1" max="50" step="0.1"></div>
+            <div class="input-field-wrap"><label class="input-field-label" for="calcHeight">ВИСОТА СТЕЛІ <span class="input-unit">м</span></label><input type="number" id="calcHeight" class="input-field" value="2.7" min="2" max="6" step="0.1"></div>
+            <div class="input-field-wrap"><label class="input-field-label" for="calcCorners">КУТИ <span class="input-unit">шт</span></label><input type="number" id="calcCorners" class="input-field" value="4" min="3" max="24" step="1"></div>
+            <div class="input-field-wrap"><label class="input-field-label" for="calcAreaManual">ПЛОЩА <span class="input-unit">м² · опц.</span></label><input type="number" id="calcAreaManual" class="input-field" placeholder="Авто" min="1" max="1000" step="0.1"></div>
+            <div class="input-field-wrap"><label class="input-field-label" for="calcPerimeterManual">ПЕРИМЕТР <span class="input-unit">м.п. · опц.</span></label><input type="number" id="calcPerimeterManual" class="input-field" placeholder="Авто" min="1" max="200" step="0.1"></div>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="calc-step" data-step="4">
+          <div class="calc-step-head">
+            <div class="calc-step-num">КРОК 04</div>
+            <h3 class="calc-step-title">Матеріал <span class="italic">полотна</span></h3>
+            <p class="calc-step-desc">Оберіть тип полотна — від базового ПВХ до преміум-тканин та архітектурних рішень.</p>
+          </div>
+          <div class="calc-options" data-group="material">
+            <button class="calc-opt" data-value="pvc-matte" data-price="280" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">◈</div><div><div class="calc-opt-title">ПВХ Матовий</div><div class="calc-opt-desc">280 ₴/м² · класика</div></div></button>
+            <button class="calc-opt" data-value="pvc-gloss" data-price="320" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">◇</div><div><div class="calc-opt-title">ПВХ Глянцевий</div><div class="calc-opt-desc">320 ₴/м² · дзеркало</div></div></button>
+            <button class="calc-opt selected" data-value="pvc-satin" data-price="360" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">◐</div><div><div class="calc-opt-title">ПВХ Сатиновий</div><div class="calc-opt-desc">360 ₴/м² · шовк</div></div></button>
+            <button class="calc-opt" data-value="fabric-descor" data-price="600" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">◉</div><div><div class="calc-opt-title">Descor DE</div><div class="calc-opt-desc">600 ₴/м² · тканина</div></div></button>
+            <button class="calc-opt" data-value="fabric-clipso" data-price="850" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">◉</div><div><div class="calc-opt-title">Clipso FR</div><div class="calc-opt-desc">850 ₴/м² · преміум</div></div></button>
+            <button class="calc-opt" data-value="floating" data-price="650" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">✦</div><div><div class="calc-opt-title">Паряща стеля</div><div class="calc-opt-desc">650 ₴/м² + 450 ₴/м.п.</div></div></button>
+            <button class="calc-opt" data-value="2level" data-price="750" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">❖</div><div><div class="calc-opt-title">Дворівнева</div><div class="calc-opt-desc">750 ₴/м² · архітектура</div></div></button>
+            <button class="calc-opt" data-value="star" data-price="2500" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">✶</div><div><div class="calc-opt-title">Зоряне небо</div><div class="calc-opt-desc">2500 ₴/м² · WOW</div></div></button>
+          </div>
+        </div>
+
+        <!-- STEP 5 -->
+        <div class="calc-step" data-step="5">
+          <div class="calc-step-head">
+            <div class="calc-step-num">КРОК 05</div>
+            <h3 class="calc-step-title"><span class="accent">Колір</span> полотна</h3>
+            <p class="calc-step-desc">150+ відтінків у наявності. Базова палітра нижче — решту обговоримо при замірі.</p>
+          </div>
+          <div class="color-palette" data-group="color">
+            <div class="color-swatch-wrap"><div class="color-swatch selected" style="background:#ffffff" data-value="white" data-name="Білий" data-hover></div><div class="color-swatch-name">Білий</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#f5f5f0" data-value="cream" data-name="Кремовий" data-hover></div><div class="color-swatch-name">Кремовий</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#e8e0d0" data-value="beige" data-name="Бежевий" data-hover></div><div class="color-swatch-name">Бежевий</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#d4c5a9" data-value="champagne" data-name="Шампань" data-hover></div><div class="color-swatch-name">Шампань</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#a0855a" data-value="gold" data-name="Золотий" data-hover></div><div class="color-swatch-name">Золотий</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#c9a96e" data-value="bronze" data-name="Бронза" data-hover></div><div class="color-swatch-name">Бронза</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#4a4a4a" data-value="graphite" data-name="Графіт" data-hover></div><div class="color-swatch-name">Графіт</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#1a1a1a" data-value="black" data-name="Чорний" data-hover></div><div class="color-swatch-name">Чорний</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#2d3e50" data-value="blue" data-name="Синій" data-hover></div><div class="color-swatch-name">Синій</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#5a7c8c" data-value="skyblue" data-name="Блакитний" data-hover></div><div class="color-swatch-name">Блакитний</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#7a8c7a" data-value="green" data-name="Зелений" data-hover></div><div class="color-swatch-name">Зелений</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#c4956a" data-value="peach" data-name="Персиковий" data-hover></div><div class="color-swatch-name">Персиковий</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#d4a0b0" data-value="pink" data-name="Рожевий" data-hover></div><div class="color-swatch-name">Рожевий</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#8b6f8b" data-value="lavender" data-name="Лаванда" data-hover></div><div class="color-swatch-name">Лаванда</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#8b4513" data-value="brown" data-name="Коричневий" data-hover></div><div class="color-swatch-name">Коричневий</div></div>
+            <div class="color-swatch-wrap"><div class="color-swatch" style="background:#b22222" data-value="burgundy" data-name="Бордо" data-hover></div><div class="color-swatch-name">Бордо</div></div>
+          </div>
+        </div>
+
+        <!-- STEP 6 -->
+        <div class="calc-step" data-step="6">
+          <div class="calc-step-head">
+            <div class="calc-step-num">КРОК 06</div>
+            <h3 class="calc-step-title"><span class="accent">Освітлення</span></h3>
+            <p class="calc-step-desc">Врахуємо вартість закладних, монтажу та самих елементів. Кількість вкажіть вручну.</p>
+          </div>
+          <div class="counter-list">
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">💡 Точкові світильники</div><div class="counter-sub">Монтаж + закладна · 300 ₴/шт</div></div><div class="counter-controls"><button class="counter-btn" data-dec="spots" data-hover>−</button><span class="counter-value" data-counter="spots">6</span><button class="counter-btn" data-inc="spots" data-hover>+</button></div></div>
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">🕯️ Люстра (крюк)</div><div class="counter-sub">Закладна під крюк · 400 ₴/шт</div></div><div class="counter-controls"><button class="counter-btn" data-dec="chandelier-hook" data-hover>−</button><span class="counter-value" data-counter="chandelier-hook">1</span><button class="counter-btn" data-inc="chandelier-hook" data-hover>+</button></div></div>
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">🕯️ Люстра (планка)</div><div class="counter-sub">Монтажна планка · 600 ₴/шт</div></div><div class="counter-controls"><button class="counter-btn" data-dec="chandelier-plate" data-hover>−</button><span class="counter-value" data-counter="chandelier-plate">0</span><button class="counter-btn" data-inc="chandelier-plate" data-hover>+</button></div></div>
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">💫 LED контурна підсвітка</div><div class="counter-sub">По периметру · 550 ₴/м.п.</div></div><div class="counter-controls"><button class="counter-btn" data-dec="led-contour" data-hover>−</button><span class="counter-value" data-counter="led-contour">0</span><button class="counter-btn" data-inc="led-contour" data-hover>+</button></div></div>
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">✦ Світлові лінії</div><div class="counter-sub">З профілем та LED · 4000 ₴/м.п.</div></div><div class="counter-controls"><button class="counter-btn" data-dec="light-lines" data-hover>−</button><span class="counter-value" data-counter="light-lines">0</span><button class="counter-btn" data-inc="light-lines" data-hover>+</button></div></div>
+          </div>
+        </div>
+
+        <!-- STEP 7 -->
+        <div class="calc-step" data-step="7">
+          <div class="calc-step-head">
+            <div class="calc-step-num">КРОК 07</div>
+            <h3 class="calc-step-title">Тип <span class="italic">профілю</span></h3>
+            <p class="calc-step-desc">Технологія кріплення визначає якість монтажу, естетику та можливість демонтажу.</p>
+          </div>
+          <div class="calc-options" data-group="profile">
+            <button class="calc-opt selected" data-value="harpoon" data-price="0" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">⬡</div><div><div class="calc-opt-title">Гарпунна</div><div class="calc-opt-desc">Євростандарт · знімна</div></div></button>
+            <button class="calc-opt" data-value="clip" data-price="0" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">🔩</div><div><div class="calc-opt-title">Клинова</div><div class="calc-opt-desc">Штапикова · класика</div></div></button>
+            <button class="calc-opt" data-value="floating" data-price="450" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">✨</div><div><div class="calc-opt-title">Парящий</div><div class="calc-opt-desc">+450 ₴/м.п. · LED</div></div></button>
+            <button class="calc-opt" data-value="invisible" data-price="250" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">◻</div><div><div class="calc-opt-title">Прихований</div><div class="calc-opt-desc">+250 ₴/м.п.</div></div></button>
+            <button class="calc-opt" data-value="shadow" data-price="350" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">◑</div><div><div class="calc-opt-title">Eurokraab тіньовий</div><div class="calc-opt-desc">+350 ₴/м.п. · преміум</div></div></button>
+            <button class="calc-opt" data-value="slot" data-price="400" data-hover><div class="calc-opt-check">✓</div><div class="calc-opt-icon">▭</div><div><div class="calc-opt-title">Slott безщільовий</div><div class="calc-opt-desc">+400 ₴/м.п. · топ</div></div></button>
+          </div>
+        </div>
+
+        <!-- STEP 8 -->
+        <div class="calc-step" data-step="8">
+          <div class="calc-step-head">
+            <div class="calc-step-num">КРОК 08</div>
+            <h3 class="calc-step-title"><span class="italic">Додаткові</span> елементи</h3>
+            <p class="calc-step-desc">Труби, вентиляція, ніші, кути, вирізи — врахуємо кожну деталь.</p>
+          </div>
+          <div class="counter-list">
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">🔴 Обхід труб</div><div class="counter-sub">Опалення, стояки · 400 ₴/шт</div></div><div class="counter-controls"><button class="counter-btn" data-dec="pipes" data-hover>−</button><span class="counter-value" data-counter="pipes">0</span><button class="counter-btn" data-inc="pipes" data-hover>+</button></div></div>
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">🌬️ Вентиляційні решітки</div><div class="counter-sub">З врізкою · 400 ₴/шт</div></div><div class="counter-controls"><button class="counter-btn" data-dec="vents" data-hover>−</button><span class="counter-value" data-counter="vents">0</span><button class="counter-btn" data-inc="vents" data-hover>+</button></div></div>
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">📐 Ніша під карниз</div><div class="counter-sub">Прихована · 1000 ₴/м.п.</div></div><div class="counter-controls"><button class="counter-btn" data-dec="niche" data-hover>−</button><span class="counter-value" data-counter="niche">0</span><button class="counter-btn" data-inc="niche" data-hover>+</button></div></div>
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">◑ Додаткові кути (понад 4)</div><div class="counter-sub">Кожен наступний · 180 ₴/шт</div></div><div class="counter-controls"><button class="counter-btn" data-dec="extra-corners" data-hover>−</button><span class="counter-value" data-counter="extra-corners">0</span><button class="counter-btn" data-inc="extra-corners" data-hover>+</button></div></div>
+            <div class="counter-row"><div class="counter-info"><div class="counter-title">⚡ Виріз під елемент</div><div class="counter-sub">Датчики, камери · 350 ₴/шт</div></div><div class="counter-controls"><button class="counter-btn" data-dec="cutouts" data-hover>−</button><span class="counter-value" data-counter="cutouts">0</span><button class="counter-btn" data-inc="cutouts" data-hover>+</button></div></div>
+          </div>
+        </div>
+
+        <!-- STEP 9 -->
+        <div class="calc-step" data-step="9">
+          <div class="calc-step-head">
+            <div class="calc-step-num">КРОК 09 · ФІНАЛ</div>
+            <h3 class="calc-step-title">Ваша <span class="accent">смета</span> готова</h3>
+            <p class="calc-step-desc">Детальний розрахунок з точністю 99.9%. Залишилось тільки замовити безкоштовний замір.</p>
+          </div>
+          <div class="calc-result">
+            <div class="result-breakdown">
+              <div class="result-breakdown-title">ДЕТАЛЬНА СМЕТА<span class="tag">PRECISION 99.9%</span></div>
+              <div class="result-list" id="resultList"></div>
+              <div class="result-total">
+                <span class="result-total-label">ЗАГАЛОМ ПІД КЛЮЧ</span>
+                <span class="result-total-value" id="resultTotal">0 ₴</span>
+              </div>
+            </div>
+            <div class="result-side">
+              <div class="result-side-card">
+                <div>
+                  <h4 class="result-side-title">Замовте безкоштовний замір</h4>
+                  <p class="result-side-desc">Майстер приїде з каталогами, зробить точні заміри та підтвердить розрахунок.</p>
+                  <ul class="result-side-features">
+                    <li>Виїзд по Дніпру та області — безкоштовно</li>
+                    <li>Каталог матеріалів та зразки з собою</li>
+                    <li>Фінальна ціна = ціна калькулятора</li>
+                    <li>Розстрочка 0% до 12 місяців</li>
+                  </ul>
+                </div>
+                <a href="tel:+380501234567" class="result-side-btn" data-hover>📞 +38 (050) 123-45-67 <span>→</span></a>
+              </div>
+              <p class="result-disclaimer">* Розрахунок орієнтовний. Фінальна ціна фіксується в договорі після заміру. Залежить від точної геометрії, висоти монтажу та індивідуальних особливостей об'єкта.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-footer">
+        <div class="calc-hint">ESC — назад · ENTER — далі</div>
+        <div class="calc-nav-btns">
+          <button class="btn btn-ghost" id="calcPrev" style="visibility:hidden;" data-hover>← Назад</button>
+          <button class="btn btn-gold" id="calcNext" data-hover>Далі <span class="btn-arrow">→</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process-section section-pad" id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-tag">04 — ПРОЦЕС</div>
+        <h2 class="section-title">Від заявки до <span class="accent">шедевра</span><br/>за 5 кроків</h2>
+      </div>
+      <p class="section-intro">Прозорий процес без прихованих платежів. Фіксована ціна в договорі. Оплата частинами.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"><div class="timeline-num">01</div></div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Заявка та консультація</h3>
+          <p class="timeline-desc">Ви залишаєте заявку через сайт, телефон або Telegram. Менеджер зв'язується протягом 15 хвилин, відповідає на всі запитання, допомагає обрати матеріал та технологію.</p>
+          <div class="timeline-meta"><span class="timeline-chip">15 ХВИЛИН</span><span class="timeline-chip">БЕЗКОШТОВНО</span></div>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"><div class="timeline-num">02</div></div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Замір на об'єкті</h3>
+          <p class="timeline-desc">Майстер приїжджає з лазерним далекоміром, каталогами матеріалів та зразками. Робить точні заміри, фотографує приміщення, узгоджує технічні деталі освітлення.</p>
+          <div class="timeline-meta"><span class="timeline-chip">40-60 ХВ</span><span class="timeline-chip">БЕЗКОШТОВНО</span><span class="timeline-chip">З КАТАЛОГОМ</span></div>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"><div class="timeline-num">03</div></div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Договір та фіксація ціни</h3>
+          <p class="timeline-desc">Підписуємо офіційний договір з фіксованою ціною. Передоплата 30%. Решта — тільки після монтажу та вашого підпису про прийняття робіт.</p>
+          <div class="timeline-meta"><span class="timeline-chip">ПЕРЕДОПЛАТА 30%</span><span class="timeline-chip">ФІКСОВАНА ЦІНА</span><span class="timeline-chip">РОЗСТРОЧКА 0%</span></div>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"><div class="timeline-num">04</div></div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Виробництво на власному цеху</h3>
+          <p class="timeline-desc">Розкрій полотна на ЧПУ-плоттері, зварювання гарпуну, перевірка якості. Для складних проєктів — індивідуальне виготовлення профілів та світлових конструкцій.</p>
+          <div class="timeline-meta"><span class="timeline-chip">1-3 ДНІ</span><span class="timeline-chip">ВЛАСНИЙ ЦЕХ</span><span class="timeline-chip">КОНТРОЛЬ ЯКОСТІ</span></div>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"><div class="timeline-num">05</div></div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Монтаж та прибирання</h3>
+          <p class="timeline-desc">Професійна бригада з 10+ років досвіду. Захист підлоги та меблів плівкою. Монтаж 3-6 годин для стандартної кімнати. Повне прибирання після робіт.</p>
+          <div class="timeline-meta"><span class="timeline-chip">3-6 ГОДИН</span><span class="timeline-chip">ГАРАНТІЯ 15 РОКІВ</span><span class="timeline-chip">ПРИБИРАННЯ</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section section-pad">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-tag">05 — ВІДГУКИ</div>
+        <h2 class="section-title">Клієнти, які <span class="italic">довірили</span><br/>нам свій простір</h2>
+      </div>
+      <p class="section-intro">Понад 4000 відгуків на Google Maps, Instagram, Facebook. Середня оцінка — 4.97 з 5.</p>
+    </div>
+    <div class="testimonials-slider-wrap reveal">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <article class="testimonial-card">
+          <div class="testimonial-rating">★★★★★</div>
+          <p class="testimonial-text">"Замовляли парящу стелю в гостьову кімнату. Хлопці зробили все за один день, прибрали за собою, навіть каву принесли. Стеля виглядає як в дорогих готелях Дубаю. Рекомендую 100%!"</p>
+          <div class="testimonial-author"><div class="testimonial-avatar">О</div><div class="testimonial-author-info"><div class="testimonial-name">Олена Ковальчук</div><div class="testimonial-role">ЖК "MANHATTAN" · ОДЕСА</div></div></div>
+        </article>
+        <article class="testimonial-card">
+          <div class="testimonial-rating">★★★★★</div>
+          <p class="testimonial-text">"Робили зоряне небо в спальні. Дружина плакала від щастя, коли вперше побачила ввечері. Дуже професійна команда, все пояснюють, радять, але не нав'язують. Ціна з калькулятора збіглась з фінальною."</p>
+          <div class="testimonial-author"><div class="testimonial-avatar">Д</div><div class="testimonial-author-info"><div class="testimonial-name">Дмитро Савченко</div><div class="testimonial-role">ПРИВАТНИЙ БУДИНОК · ДНІПРО</div></div></div>
+        </article>
+        <article class="testimonial-card">
+          <div class="testimonial-rating">★★★★★</div>
+          <p class="testimonial-text">"Оформлювали ресторан на 210 м². Складний проєкт з комбінацією матеріалів, світловими лініями та акустичними панелями. Здали в строк, без жодної правки. Клієнти в захваті, фоткають стелі частіше за страви."</p>
+          <div class="testimonial-author"><div class="testimonial-avatar">А</div><div class="testimonial-author-info"><div class="testimonial-name">Андрій Мельник</div><div class="testimonial-role">РЕСТОРАН "MIRAGE" · ХАРКІВ</div></div></div>
+        </article>
+      </div>
+      <div class="testimonials-indicators" id="testimonialsIndicators">
+        <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ (без sticky side) -->
+<section class="faq-section section-pad" id="faq">
+  <div class="container">
+    <div class="faq-layout">
+      <aside class="faq-side reveal">
+        <div class="section-tag">06 — FAQ</div>
+        <h2 class="faq-side-title">Питання,<br/>що <span class="italic" style="color:var(--c-gold);">хвилюють</span></h2>
+        <p class="faq-side-desc">Зібрали найпопулярніші запитання клієнтів за 12 років роботи. Не знайшли відповідь? Зверніться напряму.</p>
+        <div class="faq-contact">
+          <h3 class="faq-contact-title">Персональна консультація</h3>
+          <p class="faq-contact-desc">Менеджер відповість протягом 15 хвилин.</p>
+          <a href="tel:+380501234567" class="btn btn-gold" data-hover style="width:100%;">📞 +38 (050) 123-45-67</a>
+        </div>
+      </aside>
+      <div class="faq-list reveal reveal-delay-1">
+        <div class="faq-item"><button class="faq-q" data-hover aria-expanded="false"><span class="faq-q-text">Скільки часу займає монтаж натяжної стелі?</span><span class="faq-q-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Стандартна кімната до 20 м² монтується за 3-4 години. Дворівневі конструкції — 1 повний робочий день. Складні проєкти зі світловими лініями та архітектурними рішеннями — 1-2 дні. Після роботи ми не залишаємо бруду, сміття та пилу — робимо повне прибирання.</div></div></div>
+        <div class="faq-item"><button class="faq-q" data-hover aria-expanded="false"><span class="faq-q-text">Чи можна встановити натяжну стелю у ванній кімнаті?</span><span class="faq-q-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Так! ПВХ-стелі ідеально підходять для вологих приміщень. Вони не бояться води, конденсату, перепадів температур та цвілі. Більше того, ПВХ-полотно здатне витримати до 100 літрів води на 1 м² при затопленні зверху — ми приїдемо, зіллємо воду та відновимо стелю безкоштовно (в рамках гарантії).</div></div></div>
+        <div class="faq-item"><button class="faq-q" data-hover aria-expanded="false"><span class="faq-q-text">Яка гарантія на ваші роботи?</span><span class="faq-q-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Ми надаємо офіційну гарантію <strong>15 років на полотно</strong> та <strong>3 роки на монтажні роботи</strong>. Гарантійний сертифікат входить у пакет документів разом з договором. У разі заводського браку чи проблем з монтажем — безкоштовна заміна чи ремонт. Ми на ринку з 2013 року — гарантія реально працює.</div></div></div>
+        <div class="faq-item"><button class="faq-q" data-hover aria-expanded="false"><span class="faq-q-text">На скільки опускається стеля після монтажу?</span><span class="faq-q-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Мінімальне опускання — 3 см (гарпунна система на рівних стінах). Стандартно з урахуванням освітлення та комунікацій — 5-7 см. Для дворівневих конструкцій та парящих систем — 8-12 см. Для низьких стель рекомендуємо тканинні системи Clipso з мінімальним опусканням 2 см.</div></div></div>
+        <div class="faq-item"><button class="faq-q" data-hover aria-expanded="false"><span class="faq-q-text">Чи можна демонтувати та встановити полотно повторно?</span><span class="faq-q-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Так, якщо використовується гарпунна технологія. Полотно можна зняти, провести ремонт комунікацій під стелею, замінити проводку чи додати освітлення, а потім встановити те саме полотно назад. Це одна з ключових переваг нашої технології монтажу.</div></div></div>
+        <div class="faq-item"><button class="faq-q" data-hover aria-expanded="false"><span class="faq-q-text">Які матеріали ви використовуєте?</span><span class="faq-q-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Ми працюємо з <strong>сертифікованими виробниками</strong>: MSD Premium (Китай преміум-сегменту, ISO 9001), Pongs (Німеччина), Descor (Німеччина), Clipso (Франція), Lackfolie (Німеччина). Усі матеріали мають європейські сертифікати екологічності та пожежної безпеки.</div></div></div>
+        <div class="faq-item"><button class="faq-q" data-hover aria-expanded="false"><span class="faq-q-text">Чи справді ціна калькулятора збігається з фінальною?</span><span class="faq-q-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Так, у 99.9% випадків. Калькулятор враховує всі основні фактори вартості: площу, периметр, тип полотна, профіль, освітлення, кути, труби, вентиляцію. Різниця можлива лише при нестандартній геометрії (складні криволінійні форми), надвисоких стелях (понад 3.5 м) або додаткових роботах. Фінальна ціна фіксується в договорі.</div></div></div>
+        <div class="faq-item"><button class="faq-q" data-hover aria-expanded="false"><span class="faq-q-text">У яких містах ви працюєте?</span><span class="faq-q-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Основна зона — <strong>Дніпро та Дніпропетровська область</strong>. Також маємо власні бригади у Києві, Львові, Харкові, Одесі, Запоріжжі, Полтаві, Кременчуці, Черкасах, Вінниці. Для об'єктів у віддалених містах — організовуємо виїзну бригаду.</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div class="container">
+    <div class="cta-shell reveal">
+      <div class="cta-inner">
+        <div class="cta-eyebrow">ФІНАЛЬНИЙ КРОК</div>
+        <h2 class="cta-title">Готові створити <span class="italic">шедевр</span> над вашою головою?</h2>
+        <p class="cta-desc">Залиште заявку зараз — отримайте безкоштовний замір, дизайн-проєкт та фінальну ціну вже сьогодні.</p>
+        <div class="cta-actions">
+          <a href="tel:+380501234567" class="btn btn-xl cta-btn-dark" data-hover>📞 Зателефонувати <span class="btn-arrow">→</span></a>
+          <a href="https://t.me/novastelya" class="btn btn-xl cta-btn-outline-dark" data-hover>Telegram <span class="btn-arrow">→</span></a>
+        </div>
+        <div class="cta-trust"><span>Безкоштовний замір</span><span>Гарантія 15 років</span><span>Розстрочка 0%</span><span>Точність 99.9%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER (з перемикачем теми) -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="footer-logo-mark">N</div><div>NOVA STELYA</div></div>
+        <p class="footer-desc">Архітектурна студія натяжних стель №1 в Україні. Повний спектр рішень — від класичного ПВХ до архітектурного світлового дизайну. Працюємо з 2013 року.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram" data-hover>IG</a>
+          <a href="#" class="social-btn" aria-label="Facebook" data-hover>FB</a>
+          <a href="#" class="social-btn" aria-label="YouTube" data-hover>YT</a>
+          <a href="#" class="social-btn" aria-label="Telegram" data-hover>TG</a>
+        </div>
+      </div>
+      <nav aria-label="Послуги">
+        <h3 class="footer-col-title">Види стель</h3>
+        <ul class="footer-links">
+          <li><a href="#catalog" class="footer-link" data-hover>ПВХ стелі</a></li>
+          <li><a href="#catalog" class="footer-link" data-hover>Тканинні Descor</a></li>
+          <li><a href="#catalog" class="footer-link" data-hover>Clipso Premium</a></li>
+          <li><a href="#catalog" class="footer-link" data-hover>Парящі системи</a></li>
+          <li><a href="#catalog" class="footer-link" data-hover>Світлові лінії</a></li>
+          <li><a href="#catalog" class="footer-link" data-hover>Зоряне небо</a></li>
+          <li><a href="#catalog" class="footer-link" data-hover>Фотодрук 3D</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Приміщення">
+        <h3 class="footer-col-title">Приміщення</h3>
+        <ul class="footer-links">
+          <li><a href="#rooms" class="footer-link" data-hover>Вітальня</a></li>
+          <li><a href="#rooms" class="footer-link" data-hover>Спальня</a></li>
+          <li><a href="#rooms" class="footer-link" data-hover>Кухня</a></li>
+          <li><a href="#rooms" class="footer-link" data-hover>Ванна</a></li>
+          <li><a href="#rooms" class="footer-link" data-hover>Дитяча</a></li>
+          <li><a href="#rooms" class="footer-link" data-hover>Офіс</a></li>
+          <li><a href="#rooms" class="footer-link" data-hover>HoReCa</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Компанія">
+        <h3 class="footer-col-title">Компанія</h3>
+        <ul class="footer-links">
+          <li><a href="#" class="footer-link" data-hover>Про нас</a></li>
+          <li><a href="#catalog" class="footer-link" data-hover>Портфоліо</a></li>
+          <li><a href="#process" class="footer-link" data-hover>Процес</a></li>
+          <li><a href="#faq" class="footer-link" data-hover>FAQ</a></li>
+          <li><a href="#" class="footer-link" data-hover>Відгуки</a></li>
+          <li><a href="#" class="footer-link" data-hover>Блог</a></li>
+          <li><a href="#" class="footer-link" data-hover>Кар'єра</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3 class="footer-col-title">Контакти</h3>
+        <ul class="footer-links">
+          <li><a href="tel:+380501234567" class="footer-link" data-hover>+38 (050) 123-45-67</a></li>
+          <li><a href="tel:+380671234567" class="footer-link" data-hover>+38 (067) 123-45-67</a></li>
+          <li><a href="mailto:hello@novastelya.com" class="footer-link" data-hover>hello@novastelya.com</a></li>
+          <li><span class="footer-link">Дніпро, вул. Глінки 2</span></li>
+          <li><span class="footer-link">Пн–Нд · 08:00–20:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2013—2026 NOVA STELYA · ВСІ ПРАВА ЗАХИЩЕНІ · NOVASTELYA.COM</p>
+      <button class="footer-theme-toggle" id="footerThemeToggle" data-hover>
+        <span id="footerThemeIcon">☀</span>
+        <span id="footerThemeLabel">СВІТЛА ТЕМА</span>
+      </button>
+      <div class="footer-legal">
+        <a href="#" data-hover>ПОЛІТИКА КОНФІДЕНЦІЙНОСТІ</a>
+        <a href="#" data-hover>ДОГОВІР ОФЕРТИ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lbClose" data-hover aria-label="Закрити">✕</button>
+  <button class="lightbox-arrow prev" id="lbPrev" data-hover aria-label="Попереднє">←</button>
+  <div class="lightbox-inner">
+    <div class="lightbox-image" id="lbImage"></div>
+  </div>
+  <button class="lightbox-arrow next" id="lbNext" data-hover aria-label="Наступне">→</button>
+  <div class="lightbox-counter" id="lbCounter">1 / 1</div>
+</div>
+
+<!-- STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "NOVA STELYA",
+  "url": "https://novastelya.com",
+  "logo": "https://novastelya.com/logo.png",
+  "description": "Преміальна студія натяжних стель №1 в Україні. Повний спектр рішень.",
+  "telephone": "+380501234567",
+  "email": "hello@novastelya.com",
+  "priceRange": "₴₴₴",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "вул. Глінки 2",
+    "addressLocality": "Дніпро",
+    "addressRegion": "Дніпропетровська область",
+    "postalCode": "49000",
+    "addressCountry": "UA"
+  },
+  "geo": { "latitude": 48.4647, "longitude": 35.0462 },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "08:00", "closes": "20:00"
+  },
+  "aggregateRating": { "ratingValue": "4.97", "reviewCount": "4287" },
+  "sameAs": [
+    "https://www.instagram.com/novastelya",
+    "https://www.facebook.com/novastelya",
+    "https://t.me/novastelya"
+  ]
+}
+</script>
+
+<script>
+/* =========================================================
+   NOVA STELYA · INTERACTION ENGINE 2026
+   ========================================================= */
+
+// === THEME SYSTEM (тільки footer toggle) ===
+(function themeSystem() {
+  const root = document.documentElement;
+  const getTheme = () => {
+    try { return localStorage.getItem('nova-theme') || root.getAttribute('data-theme') || 'light'; }
+    catch(e) { return root.getAttribute('data-theme') || 'light'; }
+  };
+  const setTheme = (theme) => {
+    root.setAttribute('data-theme', theme);
+    try { localStorage.setItem('nova-theme', theme); } catch(e) {}
+    const footerIcon = document.getElementById('footerThemeIcon');
+    const footerLabel = document.getElementById('footerThemeLabel');
+    if (footerIcon) footerIcon.textContent = theme === 'dark' ? '☾' : '☀';
+    if (footerLabel) footerLabel.textContent = theme === 'dark' ? 'ТЕМНА ТЕМА' : 'СВІТЛА ТЕМА';
+  };
+  const toggle = () => setTheme(getTheme() === 'dark' ? 'light' : 'dark');
+  const footerToggle = document.getElementById('footerThemeToggle');
+  if (footerToggle) footerToggle.addEventListener('click', toggle);
+  if (window.matchMedia) {
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+      try { if (!localStorage.getItem('nova-theme')) setTheme(e.matches ? 'dark' : 'light'); }
+      catch(err) { setTheme(e.matches ? 'dark' : 'light'); }
+    });
+  }
+  setTheme(getTheme());
+})();
+
+// === PRELOADER ===
+(function preloader() {
+  const fill = document.getElementById('preloaderFill');
+  const percent = document.getElementById('preloaderPercent');
+  const status = document.getElementById('preloaderStatus');
+  const preloader = document.getElementById('preloader');
+  const stages = [[20, 'LOADING ASSETS'], [45, 'BUILDING SCENES'], [70, 'COMPUTING LAYOUT'], [90, 'INITIALIZING ENGINE'], [100, 'READY']];
+  let i = 0;
+  const tick = () => {
+    if (i >= stages.length) { setTimeout(() => { preloader.classList.add('hidden'); document.body.classList.add('loaded'); }, 400); return; }
+    const [p, s] = stages[i];
+    fill.style.width = p + '%'; percent.textContent = p + '%'; status.textContent = s;
+    i++; setTimeout(tick, 280 + Math.random() * 200);
+  };
+  setTimeout(tick, 300);
+})();
+
+// === CUSTOM CURSOR ===
+(function cursor() {
+  const dot = document.getElementById('cursorDot');
+  const ring = document.getElementById('cursorRing');
+  if (!dot || !ring) return;
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%,-50%)`; });
+  const animate = () => { rx += (mx - rx) * 0.18; ry += (my - ry) * 0.18; ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%,-50%)`; requestAnimationFrame(animate); };
+  animate();
+  document.querySelectorAll('[data-hover], a, button, input, .calc-opt, .geo-opt, .color-swatch, .catalog-item, .catalog-thumb').forEach(el => {
+    el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+    el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+  });
+  document.addEventListener('mousedown', () => ring.classList.add('clicking'));
+  document.addEventListener('mouseup', () => ring.classList.remove('clicking'));
+})();
+
+// === HEADER SCROLL ===
+(function header() {
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => { header.classList.toggle('scrolled', window.scrollY > 30); };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+})();
+
+// === SCROLL PROGRESS ===
+(function scrollProgress() {
+  const bar = document.getElementById('scrollBar');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const percent = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = percent + '%';
+  }, { passive: true });
+})();
+
+// === SECTION NAV DOTS ===
+(function sectionNav() {
+  const items = document.querySelectorAll('.section-nav-item');
+  const sections = Array.from(items).map(i => ({ el: document.getElementById(i.dataset.section), nav: i })).filter(s => s.el);
+  const update = () => {
+    const y = window.scrollY + window.innerHeight / 3;
+    let active = sections[0];
+    for (const s of sections) { if (s.el.offsetTop <= y) active = s; }
+    items.forEach(i => i.classList.remove('active'));
+    if (active) active.nav.classList.add('active');
+  };
+  window.addEventListener('scroll', update, { passive: true }); update();
+})();
+
+// === MOBILE MENU ===
+(function mobileMenu() {
+  const toggle = document.getElementById('menuToggle');
+  const menu = document.getElementById('mobileMenu');
+  toggle.addEventListener('click', () => { toggle.classList.toggle('open'); menu.classList.toggle('open'); });
+  menu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => { toggle.classList.remove('open'); menu.classList.remove('open'); });
+  });
+})();
+
+// === HERO STARS ===
+(function heroStars() {
+  const canvas = document.getElementById('heroStars');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let w, h, stars = [];
+  const resize = () => {
+    w = canvas.width = canvas.offsetWidth * window.devicePixelRatio;
+    h = canvas.height = canvas.offsetHeight * window.devicePixelRatio;
+    stars = [];
+    const count = Math.floor((w * h) / (8000 * window.devicePixelRatio));
+    for (let i = 0; i < count; i++) {
+      stars.push({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.2 + 0.2, o: Math.random() * 0.8 + 0.2, s: Math.random() * 0.02 + 0.005, d: Math.random() > 0.5 ? 1 : -1 });
+    }
+  };
+  const draw = () => {
+    ctx.clearRect(0, 0, w, h);
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    const alphaMultiplier = isDark ? 1 : 0.4;
+    for (const s of stars) {
+      s.o += s.s * s.d;
+      if (s.o > 1 || s.o < 0.1) s.d *= -1;
+      ctx.globalAlpha = s.o * alphaMultiplier;
+      ctx.fillStyle = isDark ? '#f4d9a0' : '#a87d2e';
+      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
+    }
+    requestAnimationFrame(draw);
+  };
+  resize(); draw(); window.addEventListener('resize', resize);
+})();
+
+// === REVEAL ===
+(function reveal() {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
+
+// === COUNTERS ===
+(function counters() {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const el = e.target;
+        const target = parseInt(el.dataset.counter);
+        const suffix = el.dataset.suffix || '';
+        const start = performance.now();
+        const tick = (now) => {
+          const p = Math.min((now - start) / 1800, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const val = Math.floor(eased * target);
+          el.textContent = val.toLocaleString('uk-UA') + (p >= 1 ? suffix : '');
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        io.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-counter]').forEach(el => io.observe(el));
+})();
+
+// === MANIFESTO ===
+(function manifesto() {
+  const text = document.getElementById('manifestoText');
+  if (!text) return;
+  const original = text.innerHTML;
+  const tmp = document.createElement('div');
+  tmp.innerHTML = original;
+  const processNode = (node) => {
+    if (node.nodeType === 3) {
+      const words = node.textContent.split(/(\s+)/);
+      const frag = document.createDocumentFragment();
+      words.forEach(w => {
+        if (w.match(/^\s+$/)) frag.appendChild(document.createTextNode(w));
+        else if (w) { const span = document.createElement('span'); span.className = 'word dim'; span.textContent = w; frag.appendChild(span); }
+      });
+      node.parentNode.replaceChild(frag, node);
+    } else if (node.nodeType === 1) { Array.from(node.childNodes).forEach(processNode); }
+  };
+  Array.from(tmp.childNodes).forEach(processNode);
+  text.innerHTML = '';
+  while (tmp.firstChild) text.appendChild(tmp.firstChild);
+  const words = text.querySelectorAll('.word');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const observer = new IntersectionObserver((wEntries) => {
+          wEntries.forEach(we => { if (we.isIntersecting) { we.target.classList.remove('dim'); observer.unobserve(we.target); } });
+        }, { threshold: 1, rootMargin: '0px 0px -20% 0px' });
+        words.forEach(w => observer.observe(w));
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  io.observe(text);
+})();
+
+// =========================================================
+// CATALOG ENGINE (Unified: categories + items + portfolio slider + lightbox)
+// =========================================================
+(function catalog() {
+  // Image URLs (використовуємо ті що вже є в проєкті)
+  const IMG = {
+    matte: 'https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/10e834e91-4fd1-437e-8481-580f0f86cb10.png',
+    gloss: 'https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/11bfa0062-bea7-4c3a-87c7-6783fc4ce86c.png',
+    main:  'https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/1801e3a95-5dcf-4a0d-a035-b6694fe2aa20.png',
+    spa:   'https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/177ada8fb-6476-4607-88bc-e08af5a1b27b.png',
+    led:   'https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/14f5cad81-704b-42e9-9933-396a78664180.png',
+    rest:  'https://image.qwenlm.ai/public_source/256a54b3-3a3e-4758-b2cf-1024b068ebb0/16ad593ee-8e03-4dc6-b867-7ff62ff58c08.png'
+  };
+
+  // Data: categories -> items -> portfolio
+  const DATA = {
+    materials: [
+      {
+        id: 'matte', name: 'ПВХ Матовий', icon: '◈', price: 'від 280 ₴/м²',
+        badge: 'PVC MATTE · CLASSIC',
+        desc: 'Класичне рівне покриття, що імітує ідеально пофарбовану стелю. Без відблисків, довговічне, доступне у 150+ відтінках. Ідеальне для спальні та дитячої.',
+        meta: ['від 280 ₴/м²', 'Гарантія 15 років', '150+ кольорів'],
+        portfolio: [
+          { img: IMG.matte, tag: 'СПАЛЬНЯ 18 М²', title: 'Спальня · ЖК "River Stone"', loc: 'Дніпро' },
+          { img: IMG.main, tag: 'ВІТАЛЬНЯ 28 М²', title: 'Вітальня · приватний будинок', loc: 'Київ' },
+          { img: IMG.spa, tag: 'КАБІНЕТ 14 М²', title: 'Кабінет у мінімалізмі', loc: 'Львів' },
+          { img: IMG.matte, tag: 'ДИТЯЧА 16 М²', title: 'Дитяча з фотодруком', loc: 'Запоріжжя' }
+        ]
+      },
+      {
+        id: 'gloss', name: 'ПВХ Глянцевий', icon: '◇', price: 'від 320 ₴/м²',
+        badge: 'PVC GLOSS · MIRROR',
+        desc: 'Дзеркальний ефект візуально збільшує простір на 30%. Ідеально для невеликих кімнат, передпокоїв та сучасних інтер\'єрів у стилі хай-тек.',
+        meta: ['від 320 ₴/м²', '+30% візуального простору', 'Хай-тек стиль'],
+        portfolio: [
+          { img: IMG.gloss, tag: 'КУХНЯ 12 М²', title: 'Кухня · ЖК "Manhattan"', loc: 'Одеса' },
+          { img: IMG.main, tag: 'ПЕРЕДПОКІЙ 6 М²', title: 'Передпокій з нішою', loc: 'Дніпро' },
+          { img: IMG.gloss, tag: 'ВАННА 5 М²', title: 'Ванна кімната', loc: 'Київ' },
+          { img: IMG.rest, tag: 'ХОЛ 24 М²', title: 'Хол готелю', loc: 'Харків' }
+        ]
+      },
+      {
+        id: 'satin', name: 'ПВХ Сатиновий', icon: '◐', price: 'від 360 ₴/м²',
+        badge: 'PVC SATIN · SILK',
+        desc: 'Шовковиста текстура з легким перламутровим відблиском. Золота середина між матовим і глянцем. Найпопулярніший вибір наших клієнтів.',
+        meta: ['від 360 ₴/м²', 'Перламутровий ефект', 'Бестселер'],
+        portfolio: [
+          { img: IMG.main, tag: 'ВІТАЛЬНЯ 32 М²', title: 'Вітальня з LED', loc: 'Дніпро' },
+          { img: IMG.matte, tag: 'СПАЛЬНЯ 20 М²', title: 'Master-спальня', loc: 'Київ' },
+          { img: IMG.led, tag: 'ОФІС 45 М²', title: 'IT-офіс', loc: 'Львів' },
+          { img: IMG.spa, tag: 'КАБІНЕТ 16 М²', title: 'Домашній кабінет', loc: 'Одеса' }
+        ]
+      },
+      {
+        id: 'descor', name: 'Descor (Німеччина)', icon: '◉', price: 'від 600 ₴/м²',
+        badge: 'DESCOR DE · FABRIC',
+        desc: 'Тканинні стелі преміум-класу від німецького виробника. Монтаж без нагріву, дихаючий матеріал, термін служби 25+ років. Ідеальні для спалень та дитячих.',
+        meta: ['від 600 ₴/м²', 'Без нагріву', '25+ років служби'],
+        portfolio: [
+          { img: IMG.matte, tag: 'СПАЛЬНЯ 22 М²', title: 'Спальня · преміум ЖК', loc: 'Київ' },
+          { img: IMG.spa, tag: 'КАБІНЕТ 18 М²', title: 'Кабінет з бібліотекою', loc: 'Дніпро' },
+          { img: IMG.main, tag: 'ВІТАЛЬНЯ 40 М²', title: 'Вітальня · котедж', loc: 'Львів' },
+          { img: IMG.rest, tag: 'ЛОФТ 60 М²', title: 'Лофт-апартаменти', loc: 'Харків' }
+        ]
+      },
+      {
+        id: 'clipso', name: 'Clipso (Франція)', icon: '◉', price: 'від 850 ₴/м²',
+        badge: 'CLIPSO FR · PREMIUM',
+        desc: 'Найвищий клас тканинних стель. Французька якість, мінімальне опускання всього 2 см, антибактеріальне покриття. Для найвибагливіших клієнтів.',
+        meta: ['від 850 ₴/м²', 'Опускання 2 см', 'Антибактеріальне'],
+        portfolio: [
+          { img: IMG.spa, tag: 'СПАЛЬНЯ 25 М²', title: 'Master-спальня', loc: 'Київ' },
+          { img: IMG.main, tag: 'ПЕНТХАУС 80 М²', title: 'Пентхаус · преміум', loc: 'Одеса' },
+          { img: IMG.matte, tag: 'КАБІНЕТ 20 М²', title: 'VIP-кабінет', loc: 'Дніпро' },
+          { img: IMG.rest, tag: 'ГОТЕЛЬ 120 М²', title: '5★ готель', loc: 'Львів' }
+        ]
+      }
+    ],
+    tech: [
+      {
+        id: 'floating', name: 'Парящі стелі', icon: '✦', price: 'від 650 ₴/м²',
+        badge: 'FLOATING · LED PERIMETER',
+        desc: 'Прихована LED-підсвітка по всьому периметру створює ефект "паріння" стелі в повітрі. Сучасне архітектурне рішення, що додає візуальної легкості.',
+        meta: ['від 650 ₴/м² + 450 ₴/м.п.', 'RGB / білий', 'Діммер в комплекті'],
+        portfolio: [
+          { img: IMG.main, tag: 'ВІТАЛЬНЯ 28 М²', title: 'Вітальня · ЖК "Липки"', loc: 'Київ' },
+          { img: IMG.led, tag: 'СПАЛЬНЯ 18 М²', title: 'Спальня з RGB', loc: 'Дніпро' },
+          { img: IMG.rest, tag: 'РЕСТОРАН 90 М²', title: 'Ресторан "MIRAGE"', loc: 'Харків' },
+          { img: IMG.main, tag: 'ХОЛ 24 М²', title: 'Хол котеджу', loc: 'Одеса' }
+        ]
+      },
+      {
+        id: 'lightlines', name: 'Світлові лінії', icon: '━', price: 'від 4000 ₴/м.п.',
+        badge: 'LINEAR LIGHT · ARCHITECTURE',
+        desc: 'Архітектурні LED-конструкції будь-якої форми — прямі, ламані, фігурні. Профіль, LED-стрічка та розсіювач інтегровані в полотно. Це світло як частина архітектури.',
+        meta: ['від 4000 ₴/м.п.', 'Будь-яка форма', 'Профіль + LED'],
+        portfolio: [
+          { img: IMG.led, tag: 'ОФІС 145 М²', title: 'IT-офіс · лінії-лабіринт', loc: 'Харків' },
+          { img: IMG.main, tag: 'ВІТАЛЬНЯ 35 М²', title: 'Вітальня · геометричні', loc: 'Київ' },
+          { img: IMG.rest, tag: 'САЛОН 60 М²', title: 'Beauty-салон', loc: 'Дніпро' },
+          { img: IMG.led, tag: 'КУХНЯ 18 М²', title: 'Кухня-студія', loc: 'Львів' }
+        ]
+      },
+      {
+        id: 'star', name: 'Зоряне небо', icon: '✶', price: 'від 2500 ₴/м²',
+        badge: 'STAR SKY · GALAXY',
+        desc: 'Оптоволокно (до 150 точок на м²) + LED-прожектор створюють справжню нічну галактику. Єфект мерехтіння, падаючі зірки, туманності — все під вашим контролем.',
+        meta: ['від 2500 ₴/м²', 'До 150 зірок/м²', 'Пульт керування'],
+        portfolio: [
+          { img: IMG.main, tag: 'СПАЛЬНЯ 18 М²', title: 'Галактика в спальні', loc: 'Дніпро' },
+          { img: IMG.spa, tag: 'ВАННА 9 М²', title: 'SPA-ефект', loc: 'Львів' },
+          { img: IMG.rest, tag: 'ДИТЯЧА 14 М²', title: 'Космос для дітей', loc: 'Київ' },
+          { img: IMG.main, tag: 'HOME CINEMA', title: 'Домашній кінотеатр', loc: 'Одеса' }
+        ]
+      },
+      {
+        id: 'photo', name: 'Фотодрук / 3D', icon: '◉', price: 'від 1200 ₴/м²',
+        badge: 'PHOTO PRINT · 1440 DPI',
+        desc: 'Ваше власне зображення або 3D-ефект глибини на стелі. Роздільна здатність до 1440 dpi, еко-чорнило, стійкість до вигорання 25+ років.',
+        meta: ['від 1200 ₴/м²', '1440 dpi', 'Еко-чорнило'],
+        portfolio: [
+          { img: IMG.rest, tag: 'ДИТЯЧА 16 М²', title: 'Галактика · дитяча', loc: 'Запоріжжя' },
+          { img: IMG.main, tag: 'КУХНЯ 12 М²', title: 'Небо з хмарами', loc: 'Дніпро' },
+          { img: IMG.spa, tag: 'ВАННА 7 М²', title: 'Тропіки', loc: 'Київ' },
+          { img: IMG.rest, tag: 'КАФЕ 40 М²', title: 'Арт-кафе', loc: 'Львів' }
+        ]
+      },
+      {
+        id: '2level', name: 'Дворівневі стелі', icon: '❖', price: 'від 750 ₴/м²',
+        badge: 'MULTI-LEVEL · ARCHITECTURE',
+        desc: 'Складні багаторівневі конструкції з переходами, нішами та комбінацією різних матеріалів. Архітектурна геометрія для найамбітніших інтер\'єрів.',
+        meta: ['від 750 ₴/м²', 'До 3 рівнів', 'Ніші та переходи'],
+        portfolio: [
+          { img: IMG.main, tag: 'ВІТАЛЬНЯ 36 М²', title: 'Зонація дворівнева', loc: 'Київ' },
+          { img: IMG.led, tag: 'СПАЛЬНЯ 22 М²', title: 'З підсвіченим колом', loc: 'Дніпро' },
+          { img: IMG.rest, tag: 'РЕСТОРАН 80 М²', title: 'HoReCa проєкт', loc: 'Харків' },
+          { img: IMG.main, tag: 'ХОЛ 30 М²', title: 'Хол · 3 рівні', loc: 'Одеса' }
+        ]
+      }
+    ],
+    solutions: [
+      {
+        id: 'shadow', name: 'Тіньовий профіль Eurokraab', icon: '◑', price: '+350 ₴/м.п.',
+        badge: 'EUROKRAAB · SHADOW GAP',
+        desc: 'Преміум-технологія з тіньовим зазором між стелею та стіною. Створює ефект "левітуючої" стелі без видимого профілю. Вибір архітекторів та дизайнерів.',
+        meta: ['+350 ₴/м.п.', 'Тіньовий зазор 8 мм', 'Преміум-монтаж'],
+        portfolio: [
+          { img: IMG.spa, tag: 'КАБІНЕТ 18 М²', title: 'Мінімалізм · кабінет', loc: 'Київ' },
+          { img: IMG.main, tag: 'ВІТАЛЬНЯ 30 М²', title: 'Вітальня · сканді', loc: 'Львів' },
+          { img: IMG.led, tag: 'СПАЛЬНЯ 20 М²', title: 'Спальня · лофт', loc: 'Дніпро' },
+          { img: IMG.spa, tag: 'ОФІС 50 М²', title: 'Архітектурне бюро', loc: 'Харків' }
+        ]
+      },
+      {
+        id: 'slot', name: 'Slott безщільовий', icon: '▭', price: '+400 ₴/м.п.',
+        badge: 'SLOTT · SEAMLESS',
+        desc: 'Безщільова система монтажу. Ідеально рівна стеля без видимих стиків та декоративних вставок. Найвищий рівень естетики на ринку.',
+        meta: ['+400 ₴/м.п.', 'Без стиків', 'Найвища естетика'],
+        portfolio: [
+          { img: IMG.main, tag: 'ПЕНТХАУС 90 М²', title: 'Пентхаус · seamless', loc: 'Одеса' },
+          { img: IMG.spa, tag: 'КАБІНЕТ 22 М²', title: 'Вітальня-кабінет', loc: 'Київ' },
+          { img: IMG.led, tag: 'ХОЛ 28 М²', title: 'Хол приватного будинку', loc: 'Дніпро' },
+          { img: IMG.main, tag: 'ЛОФТ 65 М²', title: 'Лофт-апартаменти', loc: 'Львів' }
+        ]
+      },
+      {
+        id: 'translucent', name: 'Напівпрозорі (translucent)', icon: '◐', price: 'від 750 ₴/м²',
+        badge: 'TRANSLUCENT · LIGHT PASS',
+        desc: 'Напівпрозоре полотно пропускає до 50% світла. LED-підсвітка за полотном створює ефект "стеля-вікно" або м\'яке розсіяне світло по всій площі.',
+        meta: ['від 750 ₴/м²', '50% пропускання світла', 'LED за полотном'],
+        portfolio: [
+          { img: IMG.spa, tag: 'ВАННА 9 М²', title: 'SPA-ефект', loc: 'Львів' },
+          { img: IMG.main, tag: 'ВАННА 12 М²', title: 'Пентхаус · ванна', loc: 'Одеса' },
+          { img: IMG.rest, tag: 'СПА-САЛОН 30 М²', title: 'СПА-салон', loc: 'Київ' },
+          { img: IMG.spa, tag: 'БАССЕЙН 40 М²', title: 'Приватний басейн', loc: 'Дніпро' }
+        ]
+      },
+      {
+        id: 'acoustic', name: 'Акустичні стелі', icon: '◉', price: 'від 950 ₴/м²',
+        badge: 'ACOUSTIC · SOUND ABSORB',
+        desc: 'Мікроперфороване полотно з акустичною підкладкою. Поглинає до 80% шуму. Ідеальне для домашніх кінотеатрів, офісів open-space та ресторанів.',
+        meta: ['від 950 ₴/м²', '-80% шуму', 'Мікроперфорація'],
+        portfolio: [
+          { img: IMG.rest, tag: 'КІНОТЕАТР 25 М²', title: 'Home cinema', loc: 'Київ' },
+          { img: IMG.led, tag: 'OPEN-SPACE 200 М²', title: 'IT-компанія', loc: 'Дніпро' },
+          { img: IMG.rest, tag: 'РЕСТОРАН 150 М²', title: 'Fine dining', loc: 'Харків' },
+          { img: IMG.main, tag: 'СТУДІЯ 30 М²', title: 'Музична студія', loc: 'Львів' }
+        ]
+      },
+      {
+        id: 'mirror', name: 'Дзеркальні стелі', icon: '◇', price: 'від 850 ₴/м²',
+        badge: 'MIRROR · 100% REFLECTION',
+        desc: 'Справжнє дзеркальне полотно з коефіцієнтом відображення до 95%. Ефект безмежної висоти. Для преміальних інтер\'єрів та комерційних просторів.',
+        meta: ['від 850 ₴/м²', '95% відображення', 'Безмежна висота'],
+        portfolio: [
+          { img: IMG.gloss, tag: 'ХОЛ 28 М²', title: 'Хол бутік-готелю', loc: 'Київ' },
+          { img: IMG.main, tag: 'РЕСТОРАН 80 М²', title: 'HoReCa · преміум', loc: 'Одеса' },
+          { img: IMG.rest, tag: 'САЛОН 40 М²', title: 'Beauty-салон', loc: 'Дніпро' },
+          { img: IMG.gloss, tag: 'ПЕРЕДПОКІЙ 10 М²', title: 'Пентхаус', loc: 'Львів' }
+        ]
+      }
+    ]
+  };
+
+  const itemsContainer = document.getElementById('catalogItems');
+  const cpMain = document.getElementById('cpMain');
+  const cpBadge = document.getElementById('cpBadge');
+  const cpName = document.getElementById('cpName');
+  const cpDesc = document.getElementById('cpDesc');
+  const cpMeta = document.getElementById('cpMeta');
+  const cpThumbs = document.getElementById('cpThumbs');
+
+  let currentCategory = 'materials';
+  let currentItemIdx = 0;
+  let currentPortfolioIdx = 0;
+
+  function renderItems() {
+    const items = DATA[currentCategory];
+    itemsContainer.innerHTML = items.map((it, i) => `
+      <button class="catalog-item ${i === currentItemIdx ? 'active' : ''}" data-idx="${i}" data-hover>
+        <div class="catalog-item-main">
+          <div class="catalog-item-icon">${it.icon}</div>
+          <div class="catalog-item-text">
+            <div class="catalog-item-name">${it.name}</div>
+            <div class="catalog-item-desc">${it.desc.substring(0, 60)}...</div>
+          </div>
+        </div>
+        <div class="catalog-item-price">${it.price}</div>
+      </button>
+    `).join('');
+
+    itemsContainer.querySelectorAll('.catalog-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentItemIdx = parseInt(btn.dataset.idx);
+        currentPortfolioIdx = 0;
+        renderItems();
+        renderPreview();
+      });
+    });
+  }
+
+  function renderPreview() {
+    const item = DATA[currentCategory][currentItemIdx];
+    const portfolio = item.portfolio[currentPortfolioIdx];
+    cpMain.style.backgroundImage = `url('${portfolio.img}')`;
+    cpBadge.textContent = item.badge;
+    cpName.textContent = portfolio.title;
+    cpDesc.textContent = item.desc;
+    cpMeta.innerHTML = item.meta.map(m => `<span>${m}</span>`).join('');
+
+    cpThumbs.innerHTML = item.portfolio.map((p, i) => `
+      <div class="catalog-thumb ${i === currentPortfolioIdx ? 'active' : ''}" data-pidx="${i}" data-hover
+        style="background-image:url('${p.img}')"></div>
+    `).join('') + `
+      <div class="catalog-thumb-more" id="openLightbox" data-hover>+${item.portfolio.length}</div>
+    `;
+
+    cpThumbs.querySelectorAll('.catalog-thumb').forEach(th => {
+      th.addEventListener('click', () => {
+        currentPortfolioIdx = parseInt(th.dataset.pidx);
+        renderPreview();
+      });
+    });
+
+    const lbBtn = document.getElementById('openLightbox');
+    if (lbBtn) lbBtn.addEventListener('click', () => openLightbox(currentPortfolioIdx));
+  }
+
+  // Category tabs
+  document.querySelectorAll('.catalog-category').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.catalog-category').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentCategory = btn.dataset.category;
+      currentItemIdx = 0;
+      currentPortfolioIdx = 0;
+      renderItems();
+      renderPreview();
+    });
+  });
+
+  // Initial render
+  renderItems();
+  renderPreview();
+
+  // === LIGHTBOX ===
+  const lightbox = document.getElementById('lightbox');
+  const lbImage = document.getElementById('lbImage');
+  const lbCounter = document.getElementById('lbCounter');
+  let lbIndex = 0;
+
+  function openLightbox(startIdx) {
+    lbIndex = startIdx;
+    updateLightbox();
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  function updateLightbox() {
+    const item = DATA[currentCategory][currentItemIdx];
+    const p = item.portfolio[lbIndex];
+    lbImage.style.backgroundImage = `url('${p.img}')`;
+    lbCounter.textContent = `${lbIndex + 1} / ${item.portfolio.length} · ${p.title}`;
+  }
+
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  document.getElementById('lbPrev').addEventListener('click', () => {
+    const total = DATA[currentCategory][currentItemIdx].portfolio.length;
+    lbIndex = (lbIndex - 1 + total) % total;
+    updateLightbox();
+  });
+  document.getElementById('lbNext').addEventListener('click', () => {
+    const total = DATA[currentCategory][currentItemIdx].portfolio.length;
+    lbIndex = (lbIndex + 1) % total;
+    updateLightbox();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') document.getElementById('lbPrev').click();
+    if (e.key === 'ArrowRight') document.getElementById('lbNext').click();
+  });
+})();
+
+// =========================================================
+// TESTIMONIALS (mobile slider indicators)
+// =========================================================
+(function testimonials() {
+  const track = document.getElementById('testimonialsTrack');
+  const indicators = document.getElementById('testimonialsIndicators');
+  if (!track || !indicators) return;
+  const dots = indicators.querySelectorAll('.dot');
+  const updateActive = () => {
+    if (window.innerWidth > 900) return;
+    const scrollLeft = track.scrollLeft;
+    const card = track.querySelector('.testimonial-card');
+    if (!card) return;
+    const cardWidth = card.offsetWidth + 16;
+    const activeIndex = Math.round(scrollLeft / cardWidth);
+    dots.forEach((d, i) => d.classList.toggle('active', i === activeIndex));
+  };
+  track.addEventListener('scroll', updateActive, { passive: true });
+  window.addEventListener('resize', updateActive);
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      const card = track.querySelector('.testimonial-card');
+      if (!card) return;
+      const cardWidth = card.offsetWidth + 16;
+      track.scrollTo({ left: i * cardWidth, behavior: 'smooth' });
+    });
+  });
+})();
+
+// === FAQ ===
+(function faq() {
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.closest('.faq-item');
+      const isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen);
+    });
+  });
+})();
+
+// =========================================================
+// CALCULATOR ENGINE
+// =========================================================
+(function calculator() {
+  const TOTAL_STEPS = 9;
+  const state = {
+    step: 1, room: 'living', geometry: 'rectangle',
+    length: 5, width: 4, height: 2.7, corners: 4,
+    areaManual: null, perimeterManual: null,
+    material: 'pvc-satin', materialPrice: 360,
+    color: 'white', colorName: 'Білий',
+    profile: 'harpoon', profilePrice: 0,
+    counters: {
+      'spots': 6, 'chandelier-hook': 1, 'chandelier-plate': 0,
+      'led-contour': 0, 'light-lines': 0,
+      'pipes': 0, 'vents': 0, 'niche': 0,
+      'extra-corners': 0, 'cutouts': 0
+    }
+  };
+  const prices = {
+    'spots': 300, 'chandelier-hook': 400, 'chandelier-plate': 600,
+    'led-contour': 550, 'light-lines': 4000,
+    'pipes': 400, 'vents': 400, 'niche': 1000,
+    'extra-corners': 180, 'cutouts': 350
+  };
+  const labels = {
+    'spots': 'Точкові світильники', 'chandelier-hook': 'Люстра (крюк)', 'chandelier-plate': 'Люстра (планка)',
+    'led-contour': 'LED контурна підсвітка', 'light-lines': 'Світлові лінії',
+    'pipes': 'Обхід труб', 'vents': 'Вентиляційні решітки', 'niche': 'Ніша під карниз',
+    'extra-corners': 'Додаткові кути', 'cutouts': 'Вирізи під елементи'
+  };
+  const perMeter = new Set(['led-contour', 'light-lines', 'niche']);
+  const areaMult = {
+    'rectangle': 1, 'square': 1, 'lshape': 0.85, 'tshape': 0.8,
+    'circle': Math.PI / 4, 'oval': 0.785, 'polygon': 0.9, 'complex': 0.85
+  };
+  const dims = () => {
+    const base = state.length * state.width;
+    const mult = areaMult[state.geometry] || 1;
+    const area = state.areaManual || base * mult;
+    const perimeter = state.perimeterManual || 2 * (state.length + state.width);
+    return { area: +area.toFixed(2), perimeter: +perimeter.toFixed(2) };
+  };
+  const calculate = () => {
+    const { area, perimeter } = dims();
+    const items = [];
+    const materialCost = area * state.materialPrice;
+    items.push({ name: `Полотно · ${state.material.toUpperCase()}`, sub: `${area.toFixed(1)} м² × ${state.materialPrice} ₴`, value: materialCost });
+    if (state.material === 'floating') items.push({ name: 'Парящий LED-ефект', sub: `${perimeter.toFixed(1)} м × 450 ₴`, value: perimeter * 450 });
+    if (state.material === '2level') items.push({ name: 'Другий рівень', sub: `+150 ₴/м² · ${area.toFixed(1)} м²`, value: area * 150 });
+    if (state.material === 'star') items.push({ name: 'Оптоволокно + контролер', sub: `${area.toFixed(1)} м² × 500 ₴`, value: area * 500 });
+    if (state.profilePrice > 0) items.push({ name: `Профіль · ${state.profile.toUpperCase()}`, sub: `${perimeter.toFixed(1)} м × ${state.profilePrice} ₴`, value: perimeter * state.profilePrice });
+    Object.keys(state.counters).forEach(k => {
+      const c = state.counters[k];
+      if (c > 0) {
+        const unit = perMeter.has(k) ? 'м.п.' : 'шт';
+        items.push({ name: labels[k], sub: `${c} ${unit} × ${prices[k]} ₴`, value: c * prices[k] });
+      }
+    });
+    if (state.corners > 4) {
+      const extra = state.corners - 4;
+      items.push({ name: 'Додаткові кути', sub: `${extra} шт × 180 ₴`, value: extra * 180 });
+    }
+    const total = items.reduce((s, i) => s + i.value, 0);
+    return { items, total: Math.round(total) };
+  };
+  const updateProgress = () => {
+    document.getElementById('calcProgressFill').style.width = ((state.step / TOTAL_STEPS) * 100) + '%';
+    document.getElementById('calcProgressText').textContent = `КРОК ${String(state.step).padStart(2,'0')} / 0${TOTAL_STEPS}`;
+  };
+  const renderResult = () => {
+    const { items, total } = calculate();
+    const list = document.getElementById('resultList');
+    list.innerHTML = items.map(i => `
+      <div class="result-item">
+        <div>
+          <div class="result-item-name">${i.name}</div>
+          <div style="font-family:var(--f-mono); font-size:11px; color:var(--c-text-mute); margin-top:2px;">${i.sub}</div>
+        </div>
+        <div class="result-item-value">${i.value.toLocaleString('uk-UA')} ₴</div>
+      </div>
+    `).join('');
+    document.getElementById('resultTotal').textContent = total.toLocaleString('uk-UA') + ' ₴';
+  };
+  const showStep = (n) => {
+    document.querySelectorAll('.calc-step').forEach(s => s.classList.remove('active'));
+    const t = document.querySelector(`.calc-step[data-step="${n}"]`);
+    if (t) t.classList.add('active');
+    document.getElementById('calcPrev').style.visibility = n === 1 ? 'hidden' : 'visible';
+    const next = document.getElementById('calcNext');
+    next.innerHTML = n === TOTAL_STEPS - 1 ? 'Розрахувати <span class="btn-arrow">✓</span>' : 'Далі <span class="btn-arrow">→</span>';
+    if (n === TOTAL_STEPS) renderResult();
+    updateProgress();
+  };
+  document.getElementById('calcNext').addEventListener('click', () => { if (state.step < TOTAL_STEPS) { state.step++; showStep(state.step); } });
+  document.getElementById('calcPrev').addEventListener('click', () => { if (state.step > 1) { state.step--; showStep(state.step); } });
+  document.addEventListener('keydown', (e) => {
+    const calc = document.getElementById('calculator');
+    if (!calc) return;
+    const rect = calc.getBoundingClientRect();
+    if (rect.top > window.innerHeight || rect.bottom < 0) return;
+    if (e.key === 'Enter') document.getElementById('calcNext').click();
+    if (e.key === 'Escape' || e.key === 'Backspace') document.getElementById('calcPrev').click();
+  });
+  document.querySelectorAll('.calc-options').forEach(group => {
+    const g = group.dataset.group;
+    group.querySelectorAll('.calc-opt').forEach(opt => {
+      opt.addEventListener('click', () => {
+        group.querySelectorAll('.calc-opt').forEach(o => o.classList.remove('selected'));
+        opt.classList.add('selected');
+        const v = opt.dataset.value;
+        if (g === 'room') state.room = v;
+        if (g === 'material') { state.material = v; state.materialPrice = parseInt(opt.dataset.price) || 360; }
+        if (g === 'profile') { state.profile = v; state.profilePrice = parseInt(opt.dataset.price) || 0; }
+      });
+    });
+  });
+  document.querySelectorAll('.geometry-grid').forEach(group => {
+    group.querySelectorAll('.geo-opt').forEach(opt => {
+      opt.addEventListener('click', () => {
+        group.querySelectorAll('.geo-opt').forEach(o => o.classList.remove('selected'));
+        opt.classList.add('selected');
+        state.geometry = opt.dataset.value;
+      });
+    });
+  });
+  const bind = (id, key, parse = parseFloat) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('input', () => { const v = parse(el.value); state[key] = isNaN(v) || el.value === '' ? null : v; });
+  };
+  bind('calcLength', 'length'); bind('calcWidth', 'width'); bind('calcHeight', 'height');
+  bind('calcCorners', 'corners', parseInt); bind('calcAreaManual', 'areaManual'); bind('calcPerimeterManual', 'perimeterManual');
+  document.querySelectorAll('.color-palette').forEach(group => {
+    group.querySelectorAll('.color-swatch').forEach(sw => {
+      sw.addEventListener('click', () => {
+        group.querySelectorAll('.color-swatch').forEach(s => s.classList.remove('selected'));
+        sw.classList.add('selected');
+        state.color = sw.dataset.value; state.colorName = sw.dataset.name;
+      });
+    });
+  });
+  document.querySelectorAll('.counter-btn[data-inc]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const k = btn.dataset.inc;
+      state.counters[k]++;
+      document.querySelector(`[data-counter="${k}"]`).textContent = state.counters[k];
+    });
+  });
+  document.querySelectorAll('.counter-btn[data-dec]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const k = btn.dataset.dec;
+      if (state.counters[k] > 0) {
+        state.counters[k]--;
+        document.querySelector(`[data-counter="${k}"]`).textContent = state.counters[k];
+      }
+    });
+  });
+  showStep(1);
+})();
+</script>
+
+</body>
+</html>
+
